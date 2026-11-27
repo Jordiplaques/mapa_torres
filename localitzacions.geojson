@@ -13661,7 +13661,7 @@
             "any": "2011",
             "figura": "Estructura de les petjades d’una pinya de 4",
             "autor": "Josep Peraire, Manuel Sangenís, Josep Maria Rosselló",
-            "altres": "Representa un 4d8 primer castell que van aixecar en aquesta plaça els Borinots.",
+            "altres": "Representa un 4d8, primer castell que van aixecar en aquesta plaça els Borinots.",
             "colla": "Castellers de Sants",
             "castells": "Sí",
             "muixerangues": "",
@@ -61217,7 +61217,7 @@
             "amfitrions": "Xiquets de Valls",
             "colla": "Colla Vella dels Xiquets de Valls, Colla Joves dels Xiquets de Valls",
             "principals_castells": "Colla Vella: 3d9(c), 4d10fm, 3d10fm, 2d8 <br>Colla Joves:3d9(c), 2d9f(c), 3d10fm(c), 2d8",
-            "info": "Primer 5d9f descarregat de l’època moderna (27/10/1996, colla Vella). Primers 3d9 sense folre carregats de la història (27/10/19). \nPrimera actuació amb 2 castells de 10 carregats per 2 colles de la mateixa vila (3d10fm carregat per la Joves i 4d10fm descarregat per la Vella el 27/10/2024) i amb 2 castells de gamma extra assolits per 2 colles diferents (2d9fm carregat per la Joves i descarregat per la Vella el 23/10/1994).",
+            "info": "Primers 2d9fm i 5d9f descarregats de l’època moderna (23/10/1994 i 27/10/1996, colla Vella). Primers 3d9 sense folre carregats de la història (27/10/19). \nPrimera actuació amb 2 castells de 10 carregats per 2 colles de la mateixa vila (3d10fm carregat per la Joves i 4d10fm descarregat per la Vella el 27/10/2024) i amb 2 castells de gamma extra assolits per 2 colles diferents (2d9fm carregat per la Joves i descarregat per la Vella el 23/10/1994).",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -171272,6 +171272,160 @@
         "colles": [],
         "colles_relacionades": [
           "Colla Castellera Los Mataresos de l'Alguer"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1845723,
+          41.4487047
+        ]
+      },
+      "properties": {
+        "id": "LC800",
+        "nom": "Espai 3 ulls",
+        "poblacio": "Barcelona (Nou Barris)",
+        "comarca": "Barcelonès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "Sí",
+        "muixerangues": "",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Colla Castellera de Nou Barris",
+            "fundacio": "2026",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/collacastellera9b/",
+            "padrines": "",
+            "altres": "🔰 En formació",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Colla Castellera de Nou Barris"
         ],
         "monuments": [],
         "murals": [],
