@@ -546,6 +546,132 @@
                 "enllac_extern": ""
               }
             ]
+          },
+          {
+            "id": "PC239",
+            "colla": "Muixeranga d'Algemesí, Castellers de Vilafranca, Colla Jove Xiquets de Tarragona",
+            "castell": "Actuació del 750 Aniversari de la Carta Pobla",
+            "data_castell": "04/09/1993",
+            "data_placa": "",
+            "incidencies": "",
+            "castells": "Sí",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          },
+          {
+            "id": "PC240",
+            "colla": "Colla Jove Xiquets de Tarragona",
+            "castell": "3d9f",
+            "data_castell": "",
+            "data_placa": "",
+            "incidencies": "",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
           }
         ],
         "places9": [
@@ -882,6 +1008,7 @@
         "colles_relacionades": [
           "Muixeranga d'Algemesí",
           "Nova Muixeranga d'Algemesí",
+          "Castellers de Vilafranca",
           "Colla Jove Xiquets de Tarragona"
         ],
         "monuments": [],
@@ -18109,6 +18236,69 @@
         "plaques": [
           {
             "id": "PC220",
+            "colla": "Brivalls de Cornudella",
+            "castell": "3d7 i primera etapa de la colla",
+            "data_castell": "1/11/1982",
+            "data_placa": "1/11/2013",
+            "incidencies": "",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "Mencició a Instagram @collajovedetarragona",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": "https://www.instagram.com/p/DabAyiUDUyD/?img_index=1"
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          },
+          {
+            "id": "PC241",
             "colla": "Colla Jove Xiquets de Tarragona",
             "castell": "3d9f (primer de la comarca del Priorat)",
             "data_castell": "05/07/2025",
@@ -18370,8 +18560,8 @@
         ],
         "colles": [],
         "colles_relacionades": [
-          "Colla Jove Xiquets de Tarragona",
-          "Brivalls de Cornudella"
+          "Brivalls de Cornudella",
+          "Colla Jove Xiquets de Tarragona"
         ],
         "monuments": [],
         "murals": [],
@@ -51214,7 +51404,7 @@
           {
             "id": "AC11",
             "colla": "Xiquets de Valls (s.XIX), Torraires de Montblanc (s.XIX)",
-            "info": "9️⃣ Plaça de 9 (3d9f, colla dels Menestrals/Roser/Nova, 23/09/1851, <b>primer castell de 9 documentat</b>).També hi ha evidències de castells de 9 per les festes de Santa Tecla de 1852, 1853, 1856, 1858, 1859, 1864 (Colla dels Menestrals/Roser), 1876 (4d9f de la Colla Vella), 1878 (3d9f de la colla Nova, <b>primera actuació documentada amb 3 colles, les 2 de Valls i una de Montblanc</b>), 1880 (3 i 4d9f de les 2 colles de Valls per Santa Tecla), 1881 (diversos 3 i 4d9f de les 2 colles per Santa Tecla  -també hi ha dubtes si s’hi pogués haver fet algun 3d9 net-), 1882 (3d9f de la Vella); i per les festes de Sant Magí de 1879 (la Vella fa el 3d9f), 1881 (4d9 -no queda clar si amb o sense folre- de la Colla Vella) i 1883 (les 2 colles de Valls fan el 3d9f i la Vella el 4d9f).\n<br>⭐ Plaça de gamma extra (pd8fm per Santa Tecla de 1878 fet per les 2 colles de Valls i el 4d9 -Colla Vella-, 3d8ps -colla Vella i Nova- fets per Santa Tecla de 1881).",
+            "info": "9️⃣ Plaça de 9 (3d9f, colla dels Menestrals/Roser/Nova, 23/09/1851, <b>primer castell de 9 documentat</b>).També hi ha evidències de castells de 9 per les festes de Santa Tecla de 1852, 1853, 1856, 1858, 1859, 1864 (Colla dels Menestrals/Roser), 1876 (4d9f de la Colla Vella), 1878 (3d9f de la colla Nova, <b>primera actuació documentada amb 3 colles, les 2 de Valls i una de Montblanc</b>), 1880 (3 i 4d9f de les 2 colles de Valls), 1881 (diversos 3 i 4d9f de les 2 colles -també hi ha dubtes si s’hi pogués haver fet algun 3d9 net-), 1882 (3d9f de la Vella); i per les festes de Sant Magí de 1879 (la Vella fa el 3d9f), 1881 (4d9 -no queda clar si amb o sense folre- de la Colla Vella) i 1883 (les 2 colles de Valls fan el 3d9f i la Vella el 4d9f).\n<br>⭐ Plaça de gamma extra (pd8fm per Santa Tecla de 1878 fet per les 2 colles de Valls i el 4d9 -Colla Vella-, 3d8ps -colla Vella i Nova- fets per Santa Tecla de 1881).",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -59233,7 +59423,7 @@
           {
             "id": "AC12",
             "colla": "Xiquets de Valls (s.XIX)",
-            "info": "9️⃣ Plaça de 9 (3d9f, 4d9f per la festa major, a principis de setembre de 1852). També es fan castells de 9 per la festa major de 1864 (hi participen les 2 colles de Valls) i 1879 (la Colla Vella hi fa el 3 i 4d9f).\n<br>⭐ Plaça de gamma extra (3d8ps) (2 referències, a principis de setembre per la la festa major de 1852 i a la festa  major de 1879 fet per la Colla Vella).",
+            "info": "9️⃣ Plaça de 9 (3d9f, 4d9f per la festa major, a principis de setembre de 1852). També es fan castells de 9 per la festa major de 1864 (hi participen les 2 colles de Valls) i 1879 (la Colla Vella hi fa el 3 i 4d9f).\n<br>⭐ Plaça de gamma extra (3d8ps) (2 referències, a principis de setembre per la festa major de 1852 i a la festa  major de 1879 fet per la Colla Vella).",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -117472,7 +117662,7 @@
         "murals": [
           {
             "emplaçament": "Carretera d’Esplugues 85",
-            "motiu": "Mural castellers de Cornellà. [Actualment desapregut -2026-]",
+            "motiu": "Mural castellers de Cornellà. [Actualment desaparegut -2026-]",
             "colla": "Castellers de Cornellà",
             "localitzacio": "grafiti",
             "material": "Valla metàl·lica",
@@ -117482,7 +117672,7 @@
             "fotos": [
               {
                 "url": "",
-                "text": "El podeu veure en el Twitter de la colla @CastCornella",
+                "text": "El podeu veure al Twitter de la colla @CastCornella",
                 "font": "",
                 "font_url": "",
                 "autor": "",
@@ -171795,6 +171985,154 @@
         "monuments": [],
         "murals": [],
         "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2523181281773361,
+          41.12105049815341
+        ]
+      },
+      "properties": {
+        "id": "LC803",
+        "nom": "Carrer dels Castellers de Tarragona",
+        "poblacio": "Tarragona",
+        "comarca": "Tarragonès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "Sí",
+        "muixerangues": "",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [],
+        "colles_relacionades": [],
+        "monuments": [],
+        "murals": [],
+        "carrers": [
+          {
+            "emplaçament": "Carrer i plaça dels Castellers",
+            "motiu": "Carrer i plaça dedicada als castellers",
+            "colla": "",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ]
       }
     }
   ]
