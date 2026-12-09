@@ -47402,16 +47402,16 @@
             "fotos": [
               {
                 "url": "",
-                "text": "",
-                "font": "Podeu veure-la al mapa de castell.manies.cat",
+                "text": "Podeu veure-la al mapa de castell.manies.cat",
+                "font": "",
                 "font_url": "",
                 "autor": "",
                 "llicencia": "",
                 "llicencia_url": "",
-                "enllac_extern": ""
+                "enllac_extern": "https://castell.manies.cat/plaques"
               },
               {
-                "url": "https://castell.manies.cat/plaques",
+                "url": "",
                 "text": "",
                 "font": "",
                 "font_url": "",
