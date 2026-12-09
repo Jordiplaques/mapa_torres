@@ -13051,7 +13051,7 @@
             "falcons": "",
             "fotos": [
               {
-                "url": "fotos/plaques/PC130.jpeg",
+                "url": "fotos/plaques/PC30.jpeg",
                 "text": "",
                 "font": "",
                 "font_url": "",
@@ -47402,16 +47402,16 @@
             "fotos": [
               {
                 "url": "",
-                "text": "Podeu veure-la al mapa de castell.manies.cat",
-                "font": "",
+                "text": "",
+                "font": "Podeu veure-la al mapa de castell.manies.cat",
                 "font_url": "",
                 "autor": "",
                 "llicencia": "",
                 "llicencia_url": "",
-                "enllac_extern": "https://castell.manies.cat/plaques"
+                "enllac_extern": ""
               },
               {
-                "url": "",
+                "url": "https://castell.manies.cat/plaques",
                 "text": "",
                 "font": "",
                 "font_url": "",
@@ -53733,7 +53733,7 @@
             "maxim_castell": "",
             "web": "",
             "padrines": "",
-            "altres": "",
+            "altres": "📖 Al 1885 es parla de 2 colles tarragonines, Colla Vella i Colla Nova dels Xiquets de Tarragona però posteriorment sembla que només n’hi hagués una coneguda com colla de la Mercè.",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -94571,70 +94571,6 @@
                 "enllac_extern": ""
               }
             ]
-          },
-          {
-            "id": "DC211",
-            "nom": "Diada d’Hivern",
-            "data": "Principis de desembre (dijous tarda).",
-            "amfitrions": "Xoriguers de la UdG",
-            "colla": "Xoriguers de la UdG",
-            "principals_castells": "",
-            "info": "",
-            "castells": "Sí",
-            "muixerangues": "",
-            "falcons": "",
-            "fotos": [
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              }
-            ]
           }
         ],
         "colles": [
@@ -94704,8 +94640,7 @@
           }
         ],
         "colles_relacionades": [
-          "Penjats del Campus de Manresa",
-          "Xoriguers de la UdG"
+          "Penjats del Campus de Manresa"
         ],
         "monuments": [],
         "murals": [],
@@ -94877,7 +94812,7 @@
       },
       "properties": {
         "id": "LC337",
-        "nom": "Univeristat de Girona  ",
+        "nom": "Universitat de Girona  ",
         "poblacio": "Girona",
         "comarca": "Gironès",
         "territori": "",
@@ -94951,7 +94886,7 @@
             "nom": "Xoriguers de la UdG",
             "fundacio": "1998",
             "inactiva": "",
-            "maxim_castell": "2d7f (2013) ",
+            "maxim_castell": "2d7f (2013) , 3d8f (2026)",
             "web": "https://www.xoriguers-udg.com/",
             "padrines": "",
             "altres": "🎓 Colla universitària",
@@ -100373,7 +100308,7 @@
             ]
           },
           {
-            "id": "",
+            "id": "DC663",
             "nom": "Festes de Sant Andreu",
             "data": "Finals de novembre.",
             "amfitrions": "Falcons de Castellcir",
@@ -117671,10 +117606,10 @@
             "falcons": "",
             "fotos": [
               {
-                "url": "",
-                "text": "El podeu veure al Twitter de la colla @CastCornella",
-                "font": "",
-                "font_url": "",
+                "url": "fotos/carrers/MC21.jpeg",
+                "text": "",
+                "font": "Twitter de la colla @CastCornella",
+                "font_url": "https://x.com/CastCornella/header_photo",
                 "autor": "",
                 "llicencia": "",
                 "llicencia_url": "",
@@ -127084,8 +127019,8 @@
             "falcons": "",
             "fotos": [
               {
-                "url": "",
-                "text": "",
+                "url": "fotos/localitzacions/DC301.jpeg",
+                "text": "Lona a la facultat de Biologia anunciant la diada del 2024",
                 "font": "",
                 "font_url": "",
                 "autor": "",
@@ -172133,6 +172068,624 @@
             ]
           }
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.827897114624932,
+          41.985065041963935
+        ]
+      },
+      "properties": {
+        "id": "LC804",
+        "nom": "Aula Magna Modest Prats (UdG)",
+        "poblacio": "Girona",
+        "comarca": "Gironès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "Sí",
+        "muixerangues": "",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [
+          {
+            "id": "PC242",
+            "colla": "Xoriguers de la UdG",
+            "castell": "3d8f",
+            "data_castell": "14/05/2026",
+            "data_placa": "",
+            "incidencies": "",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "Menció a Instagram @xoriguersudg",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": "https://www.instagram.com/p/DgmzjxqN4UM/"
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [],
+        "colles_relacionades": [
+          "Xoriguers de la UdG"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8274884870282335,
+          41.98538963252574
+        ]
+      },
+      "properties": {
+        "id": "LC805",
+        "nom": "Plaça de Sant Domènec",
+        "poblacio": "Girona",
+        "comarca": "Gironès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "Sí",
+        "muixerangues": "",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [
+          {
+            "id": "DC211",
+            "nom": "Diada d’Hivern",
+            "data": "Principis de desembre (dijous tarda).",
+            "amfitrions": "Xoriguers de la UdG",
+            "colla": "Xoriguers de la UdG",
+            "principals_castells": "",
+            "info": "",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles": [],
+        "colles_relacionades": [
+          "Xoriguers de la UdG"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8285498298944276,
+          41.96283015299025
+        ]
+      },
+      "properties": {
+        "id": "LC806",
+        "nom": "Carrer de Maria Aurèlia Capmany (Facultat de Ciències UdG)",
+        "poblacio": "Girona",
+        "comarca": "Gironès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "Sí",
+        "muixerangues": "",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [
+          {
+            "id": "DC664",
+            "nom": "Diada de Primavera",
+            "data": "Mitjan maig (dijous tarda).",
+            "amfitrions": "Xoriguers de la UdG",
+            "colla": "Xoriguers de la UdG",
+            "principals_castells": "3d8f (descarregat a l’Aula Magna, 14/05/2026)",
+            "info": "",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles": [],
+        "colles_relacionades": [
+          "Xoriguers de la UdG"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.239559709406336,
+          41.935831116787426
+        ]
+      },
+      "properties": {
+        "id": "LC807",
+        "nom": "Zona Esportiva de la Universitat de Vic",
+        "poblacio": "Vic",
+        "comarca": "Osona",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "Sí",
+        "muixerangues": "",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [
+          {
+            "id": "DC665",
+            "nom": "Trobada de colles universitàries de l’Eix",
+            "data": "Mitjan abril (dijous tarda).",
+            "amfitrions": "Emboirats de la Universitat de Vic",
+            "colla": "Xoriguers de la UdG, Emboirats de la Universitat de Vic, Marracos de la UdL, Penjats del Campus de Manresa",
+            "principals_castells": "",
+            "info": "Hi participen les colles univeristàries de Vic, Manresa, Girona i Lleida.",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles": [],
+        "colles_relacionades": [
+          "Xoriguers de la UdG",
+          "Emboirats de la Universitat de Vic",
+          "Marracos de la UdL",
+          "Penjats del Campus de Manresa"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
       }
     }
   ]
