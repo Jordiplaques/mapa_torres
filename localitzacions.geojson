@@ -13117,7 +13117,7 @@
             "maxim_castell": "4d8, 3d8(c) (2025) ",
             "web": "https://www.arreplegats.cat",
             "padrines": "",
-            "altres": "🎓 Colla universitària",
+            "altres": "🎓 Colla universitària<br>💪🏻 Primera colla universitària en descarregar el 4d8 (08/05/2009), el pd7fm (03/05/2013), el 3d8f (11/12/2014) i en carregar el 2d8fm (05/05/2016), i el 3d8 (18/12/2025).",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -14541,7 +14541,7 @@
             "maxim_castell": "3d8f (2024) ",
             "web": "https://www.ganapies.cat",
             "padrines": "",
-            "altres": "🎓 Colla universitària",
+            "altres": "🎓 Colla universitària<br>💪🏻 Primera colla universitària en carregar i descarregar el 4d8f (11/12/2025 i 14/05/2026).",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -53201,7 +53201,71 @@
             "enllac_extern": ""
           }
         ],
-        "plaques": [],
+        "plaques": [
+          {
+            "id": "PC243",
+            "colla": "Colla Jove Xiquets de Tarragona",
+            "castell": "5d8, 4d9f(c)",
+            "data_castell": "",
+            "data_placa": "",
+            "incidencies": "",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "places9": [
           {
             "castell": "4d9f(c)",
@@ -94295,7 +94359,7 @@
             "nom": "Pataquers de la URV",
             "fundacio": "2007",
             "inactiva": "",
-            "maxim_castell": "3d8f (2024), 4d8 (2026)",
+            "maxim_castell": "3d8f (2024), 4d8 (2026). Autors de la <b>millor diada dels castells universitaris; 4d8, 3d8f, 4d8f i pd7fm</b> (10/12/2026, diada d’hivern a Tarragona).",
             "web": "https://sites.google.com/view/pataquersurv/inici",
             "padrines": "Marracos UdL.",
             "altres": "🎓 Colla universitària",
