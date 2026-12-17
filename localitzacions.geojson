@@ -86694,13 +86694,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.1906706,
-          41.4330302
+          2.190677418096186,
+          41.43245297531749
         ]
       },
       "properties": {
         "id": "LC291",
-        "nom": "Fabra i Coats",
+        "nom": "Fabra i Coats (local Jove de Barcelona)",
         "poblacio": "Barcelona (Sant Andreu)",
         "comarca": "Barcelonès",
         "territori": "",
@@ -86766,7 +86766,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
-        "places8u": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "XXXIè Aniversari dels Arreplegats<br>(canvi d’ubicació per pluja)",
+            "data": "17 de desembre de 2026<br> <b>(fan el 4d8 al pati i el 3d8f a l’interior del local)</b>",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -86837,6 +86848,7 @@
           }
         ],
         "colles_relacionades": [
+          "Arreplegats de la Zona Universitària",
           "Colla Castellera Jove de Barcelona"
         ],
         "monuments": [],
@@ -92864,8 +92876,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2206327,
-          41.414781
+          2.22324099322239,
+          41.41417184244344
         ]
       },
       "properties": {
@@ -127525,10 +127537,10 @@
         "places10": [],
         "places8u": [
           {
-            "castell": "4d8",
+            "castell": "3d8f",
             "colla": "Arreplegats de la Zona Universitària",
             "diada": "XX Aniversari dels Arreplegats",
-            "data": "17 de desembre de 2015<br>(el 22/12/2016 hi fan el 4d8)",
+            "data": "17 de desembre de 2015<br><b>(el 22/12/2016 hi fan el 4d8)</b>",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -143402,7 +143414,7 @@
             "castell": "3d8f",
             "colla": "Pataquers de la URV",
             "diada": "Diada d’hivern dels Pataquers",
-            "data": "11 de desembre de 2025 (el 10/12/2026 hi fan el 4d8)",
+            "data": "11 de desembre de 2025<br> <b>(el 10/12/2026 hi fan el 4d8)</b>",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -174725,6 +174737,208 @@
             ]
           }
         ],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1905949896059553,
+          41.43262142923004
+        ]
+      },
+      "properties": {
+        "id": "LC817",
+        "nom": "Pati de la Fabra i Coats",
+        "poblacio": "Barcelona (Sant Andreu)",
+        "comarca": "Barcelonès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "Sí",
+        "muixerangues": "",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [
+          {
+            "castell": "4d8",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "XXXIè Aniversari dels Arreplegats<br>(canvi d’ubicació per pluja)",
+            "data": "17 de desembre de 2026",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [],
+        "colles_relacionades": [
+          "Arreplegats de la Zona Universitària"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.6242203243626534,
+          41.60875114984805
+        ]
+      },
+      "properties": {
+        "id": "LC818",
+        "nom": "Porxo de la biblioteca Jaume Porta (Campus de Cappont, UdL)",
+        "poblacio": "Lleida",
+        "comarca": "Segrià",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "Sí",
+        "muixerangues": "",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [
+          {
+            "castell": "4d8f",
+            "colla": "Ganàpies de la UAB",
+            "diada": "XXVI Diada d’hivern de Los Marracos<br>(canvi d’ubicació per pluja)",
+            "data": "17 de desembre de 2026",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [],
+        "colles_relacionades": [
+          "Ganàpies de la UAB"
+        ],
+        "monuments": [],
+        "murals": [],
         "carrers": []
       }
     }
