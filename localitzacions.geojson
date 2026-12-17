@@ -140,6 +140,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC1",
@@ -739,6 +740,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -1155,6 +1157,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -1559,6 +1562,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC2",
@@ -2134,6 +2138,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -2410,6 +2415,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -2757,6 +2763,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -3039,6 +3046,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -3320,6 +3328,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -3859,6 +3868,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -4079,6 +4089,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -4294,6 +4305,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -4710,6 +4722,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC22",
@@ -5387,6 +5400,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -5580,6 +5594,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -5731,6 +5746,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -6014,6 +6030,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -6165,6 +6182,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -6570,6 +6588,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -6724,6 +6743,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -7065,6 +7085,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "4d8",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "V Diada de primavera dels Trempats<br>(a l’interior del local per la pluja)",
+            "data": "25 de maig de 2023",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -7135,7 +7167,8 @@
           }
         ],
         "colles_relacionades": [
-          "Castellers de Barcelona"
+          "Castellers de Barcelona",
+          "Arreplegats de la Zona Universitària"
         ],
         "monuments": [],
         "murals": [],
@@ -7281,6 +7314,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -7810,6 +7844,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -8484,6 +8519,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -8767,6 +8803,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -8918,6 +8955,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -9135,6 +9173,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -9286,6 +9325,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -9691,6 +9731,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -9910,6 +9951,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -10061,6 +10103,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -10470,6 +10513,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -10751,6 +10795,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -10968,6 +11013,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -11185,6 +11231,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -11336,6 +11383,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -11618,6 +11666,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -11769,6 +11818,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -12047,6 +12097,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -12396,6 +12447,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -12549,6 +12601,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -12703,6 +12756,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -12888,6 +12942,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "4d8",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "Diada de primavera dels Arreplegats",
+            "data": "8 de maig de 2009",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -13106,6 +13172,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -13448,6 +13515,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -14180,6 +14248,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -14401,6 +14470,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "Diada dels Ganàpies",
+            "data": "11 de desembre de 2014",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -14600,7 +14681,8 @@
           }
         ],
         "colles_relacionades": [
-          "Ganàpies de la UAB"
+          "Ganàpies de la UAB",
+          "Arreplegats de la Zona Universitària"
         ],
         "monuments": [],
         "murals": [
@@ -14809,6 +14891,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -15218,6 +15301,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC3",
@@ -15495,6 +15579,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -15710,6 +15795,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -16054,6 +16140,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -16271,6 +16358,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -16552,6 +16640,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -16768,6 +16857,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -17112,6 +17202,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -17263,6 +17354,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -17672,6 +17764,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC4",
@@ -17951,6 +18044,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -18426,6 +18520,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -18707,6 +18802,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -19303,6 +19399,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC5",
@@ -19842,6 +19939,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -20120,6 +20218,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -20474,6 +20573,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -20954,6 +21054,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC6",
@@ -21885,6 +21986,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -21974,6 +22076,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -22122,6 +22225,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -22367,6 +22471,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -22586,6 +22691,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -22803,6 +22909,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -23084,6 +23191,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -23365,6 +23473,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -23713,6 +23822,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -24056,6 +24166,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -24273,6 +24384,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -24948,6 +25060,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -25291,6 +25404,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -25897,6 +26011,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -26307,6 +26422,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -26524,6 +26640,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -26927,6 +27044,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -27277,6 +27395,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -27621,6 +27740,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -27903,6 +28023,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -28191,6 +28312,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC7",
@@ -28727,6 +28849,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -29011,6 +29134,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -29292,6 +29416,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -30709,6 +30834,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -31253,6 +31379,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -31527,6 +31654,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -31871,6 +31999,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -32088,6 +32217,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -32303,6 +32433,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC8",
@@ -32713,6 +32844,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -33056,6 +33188,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -33273,6 +33406,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -33739,6 +33873,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -34151,6 +34286,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -34808,6 +34944,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -35027,6 +35164,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -35441,6 +35579,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -35592,6 +35731,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -35743,6 +35883,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -36024,6 +36165,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -36371,6 +36513,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -36652,6 +36795,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -36869,6 +37013,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -37086,6 +37231,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -37237,6 +37383,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -37640,6 +37787,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -37985,6 +38133,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -38200,6 +38349,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -38544,6 +38694,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -38695,6 +38846,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -38911,6 +39063,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -39063,6 +39216,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -39404,6 +39558,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -40009,6 +40164,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC9",
@@ -40486,6 +40642,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -40703,6 +40860,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -40854,6 +41012,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -41069,6 +41228,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -41350,6 +41510,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -41565,6 +41726,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -41781,6 +41943,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -41998,6 +42161,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -42213,6 +42377,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -42629,6 +42794,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC10",
@@ -43428,6 +43594,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -43645,6 +43812,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -44115,6 +44283,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -44657,6 +44826,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -44937,6 +45107,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -45280,6 +45451,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -45687,6 +45859,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -46034,6 +46207,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -46311,6 +46485,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -46721,6 +46896,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -46872,6 +47048,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -47025,6 +47202,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -47303,6 +47481,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -47456,6 +47635,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -47673,6 +47853,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -47824,6 +48005,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -48039,6 +48221,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -48512,6 +48695,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -48731,6 +48915,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -49144,6 +49329,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -49425,6 +49611,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -49831,6 +50018,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -50496,6 +50684,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -50714,6 +50903,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -50996,6 +51186,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -51400,6 +51591,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC11",
@@ -51679,8 +51871,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.2567146,
-          41.1162701
+          1.2568266125068703,
+          41.116349479710436
         ]
       },
       "properties": {
@@ -51813,6 +52005,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -51881,141 +52074,13 @@
             ]
           }
         ],
-        "colles": [
-          {
-            "nom": "Colla Jove Xiquets de Tarragona",
-            "fundacio": "1979",
-            "inactiva": "",
-            "maxim_castell": "4d9(c) (2017), 3d10fm (2016), 4d10fm(c) (2026)",
-            "web": "https://jovedetarragona.cat/",
-            "padrines": "Brivalls de Cornudella.",
-            "altres": "💜 Primera colla en fer un castell de 10 amb una dona de cap de colla (Gina Fort, 3d10fm, 30/08/2026).\n🎨 A la categoria “murals” podeu veure fotos de murals en el local de la colla.",
-            "castells": "Sí",
-            "muixerangues": "",
-            "falcons": "",
-            "fotos": [
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              }
-            ]
-          }
-        ],
+        "colles": [],
         "colles_relacionades": [
           "Colla Jove Xiquets de Tarragona",
           "Xiquets de Valls (s.XIX)"
         ],
         "monuments": [],
-        "murals": [
-          {
-            "emplaçament": "Local CJXT",
-            "motiu": "Pintura a la porta del local (data foto 2023)",
-            "colla": "Colla Jove Xiquets de Tarragona",
-            "localitzacio": "Pintura",
-            "material": "Paret",
-            "castells": "Sí",
-            "muixerangues": "",
-            "falcons": "",
-            "fotos": [
-              {
-                "url": "fotos/colles/CC185.jpg",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              }
-            ]
-          }
-        ],
+        "murals": [],
         "carrers": [
           {
             "emplaçament": "Plaça de l’Esperidió",
@@ -52157,6 +52222,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -52558,6 +52624,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -52912,6 +52979,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -53404,6 +53472,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC23",
@@ -54200,6 +54269,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC24",
@@ -54937,6 +55007,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -55218,6 +55289,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -55630,6 +55702,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -56173,6 +56246,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -57099,6 +57173,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -57444,6 +57519,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -57657,6 +57733,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -57940,6 +58017,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -58091,6 +58169,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -58308,6 +58387,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -58459,6 +58539,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -58610,6 +58691,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -59080,6 +59162,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -59483,6 +59566,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC12",
@@ -60049,6 +60133,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -60172,6 +60257,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -60386,6 +60472,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -60664,6 +60751,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC13",
@@ -61205,6 +61293,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC14",
@@ -62190,6 +62279,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -62369,6 +62459,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -62579,6 +62670,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -62690,6 +62782,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -62927,6 +63020,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -63210,6 +63304,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -63428,6 +63523,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -63831,6 +63927,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -63984,6 +64081,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -64135,6 +64233,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -64286,6 +64385,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -64438,6 +64538,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -64654,6 +64755,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -65065,6 +65167,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -65347,6 +65450,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -67025,6 +67129,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC15",
@@ -68144,6 +68249,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -68489,6 +68595,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -68960,6 +69067,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -69436,6 +69544,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC20",
@@ -69755,6 +69864,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -70144,6 +70254,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -70488,6 +70599,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -70701,6 +70813,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -70917,6 +71030,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -71068,6 +71182,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -71284,6 +71399,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -71690,6 +71806,7 @@
           }
         ],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -71972,6 +72089,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC16",
@@ -72514,6 +72632,7 @@
             "fotos": []
           }
         ],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -73252,6 +73371,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -73341,6 +73461,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -73489,6 +73610,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -73639,6 +73761,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -73851,6 +73974,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -74196,6 +74320,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -74412,6 +74537,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -74501,6 +74627,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -74614,6 +74741,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -74954,6 +75082,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -75129,6 +75258,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -75282,6 +75412,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -75436,6 +75567,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -75590,6 +75722,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -75875,6 +76008,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -76029,6 +76163,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -76183,6 +76318,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -76337,6 +76473,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -76491,6 +76628,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -76645,6 +76783,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -76799,6 +76938,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -76953,6 +77093,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -77107,6 +77248,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -77261,6 +77403,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -77415,6 +77558,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -77569,6 +77713,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -77723,6 +77868,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -77879,6 +78025,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -78098,6 +78245,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -78252,6 +78400,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -78406,6 +78555,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -78624,6 +78774,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -78778,6 +78929,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -78996,6 +79148,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -79151,6 +79304,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -79305,6 +79459,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -79459,6 +79614,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -79613,6 +79769,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -79767,6 +79924,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -79921,6 +80079,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -80075,6 +80234,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -80229,6 +80389,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -80383,6 +80544,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -80600,6 +80762,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -80754,6 +80917,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -80971,6 +81135,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -81191,6 +81356,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -81345,6 +81511,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -81499,6 +81666,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -81653,6 +81821,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -81807,6 +81976,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -81961,6 +82131,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -82372,6 +82543,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -82526,6 +82698,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -82680,6 +82853,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -82834,6 +83008,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -82988,6 +83163,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -83142,6 +83318,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -83296,6 +83473,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -83450,6 +83628,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -83604,6 +83783,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -83758,6 +83938,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -83912,6 +84093,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -84066,6 +84248,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -84220,6 +84403,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -84437,6 +84621,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -84591,6 +84776,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -84745,6 +84931,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -84899,6 +85086,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -85053,6 +85241,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -85272,6 +85461,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -85426,6 +85616,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -85645,6 +85836,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -85799,6 +85991,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -85953,6 +86146,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -86107,6 +86301,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -86261,6 +86456,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -86415,6 +86611,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -86569,6 +86766,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -86723,6 +86921,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -86940,6 +87139,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -87159,6 +87359,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -87313,6 +87514,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -87467,6 +87669,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -87621,6 +87824,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -87775,6 +87979,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -87929,6 +88134,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -88083,6 +88289,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -88237,6 +88444,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -88391,6 +88599,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -88612,6 +88821,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -88831,6 +89041,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -89049,6 +89260,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -89139,6 +89351,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -89293,6 +89506,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -89447,6 +89661,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -89601,6 +89816,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -89755,6 +89971,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -89909,6 +90126,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -90126,6 +90344,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -90341,6 +90560,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -90495,6 +90715,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -90649,6 +90870,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -90803,6 +91025,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -90957,6 +91180,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -91176,6 +91400,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -91330,6 +91555,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -91484,6 +91710,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -91638,6 +91865,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -91792,6 +92020,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -91946,6 +92175,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -92100,6 +92330,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -92254,6 +92485,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -92408,6 +92640,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f (Bergants 2025) – 4d8 (Pataquers 2026)",
+            "colla": "Bergants del Campus de Terrassa, Pataquers de la URV",
+            "diada": "Diades de primavera i hivern dels Bergants",
+            "data": "22 de maig de 2025  (primer castell de 8) – 3 de desembre de 2026 (primer 4d8)",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -92607,7 +92851,8 @@
           }
         ],
         "colles_relacionades": [
-          "Bergants del Campus de Terrassa"
+          "Bergants del Campus de Terrassa",
+          "Pataquers de la URV"
         ],
         "monuments": [],
         "murals": [],
@@ -92691,6 +92936,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -92910,6 +93156,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -93193,6 +93440,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -93412,6 +93660,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -93566,6 +93815,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -93849,6 +94099,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -94068,6 +94319,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -94351,6 +94603,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -94505,6 +94758,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -94788,6 +95042,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -94942,6 +95197,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -95096,6 +95352,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -95250,6 +95507,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -95404,6 +95662,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -95558,6 +95817,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -95712,6 +95972,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -95866,6 +96127,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -96020,6 +96282,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -96174,6 +96437,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -96328,6 +96592,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -96482,6 +96747,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -96636,6 +96902,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -96790,6 +97057,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -96944,6 +97212,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -97098,6 +97367,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -97252,6 +97522,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -97406,6 +97677,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -97560,6 +97832,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -97779,6 +98052,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -97933,6 +98207,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -98087,6 +98362,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -98241,6 +98517,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -98395,6 +98672,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -98549,6 +98827,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -98703,6 +98982,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -98857,6 +99137,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -99011,6 +99292,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -99230,6 +99512,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -99384,6 +99667,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -99538,6 +99822,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -99688,6 +99973,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -99842,6 +100128,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -99996,6 +100283,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -100150,6 +100438,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -100304,6 +100593,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -100587,6 +100877,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -100741,6 +101032,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -100895,6 +101187,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -101114,6 +101407,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -101268,6 +101562,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -101422,6 +101717,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -101576,6 +101872,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -101730,6 +102027,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -101884,6 +102182,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -102038,6 +102337,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -102192,6 +102492,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -102346,6 +102647,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -102500,6 +102802,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -102654,6 +102957,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -102808,6 +103112,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -102962,6 +103267,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -103116,6 +103422,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -103270,6 +103577,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -103424,6 +103732,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -103578,6 +103887,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -103732,6 +104042,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -103886,6 +104197,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -104040,6 +104352,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -104194,6 +104507,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -104348,6 +104662,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -104502,6 +104817,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -104656,6 +104972,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -104810,6 +105127,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -104964,6 +105282,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -105121,6 +105440,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -105340,6 +105660,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -105626,6 +105947,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -105845,6 +106167,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -106001,6 +106324,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -106215,6 +106539,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -106432,6 +106757,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -106584,6 +106910,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -106738,6 +107065,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -106890,6 +107218,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -107042,6 +107371,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -107194,6 +107524,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -107344,6 +107675,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -107497,6 +107829,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -107712,6 +108045,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -107864,6 +108198,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -108078,6 +108413,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -108232,6 +108568,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -108321,6 +108658,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -108475,6 +108813,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -108629,6 +108968,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -108783,6 +109123,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -109064,6 +109405,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -109283,6 +109625,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -109372,6 +109715,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -109526,6 +109870,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -109744,6 +110089,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -109897,6 +110243,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -110113,6 +110460,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -110202,6 +110550,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "4d8",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "XXII Diada de primavera dels Marracos",
+            "data": "18 de maig de 2023",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -110401,6 +110761,7 @@
           }
         ],
         "colles_relacionades": [
+          "Arreplegats de la Zona Universitària",
           "Marracos de la UdL"
         ],
         "monuments": [],
@@ -110485,6 +110846,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -110639,6 +111001,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -111052,6 +111415,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -111206,6 +111570,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -111425,6 +111790,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -111579,6 +111945,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -111733,6 +112100,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -111887,6 +112255,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -112106,6 +112475,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -112325,6 +112695,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -112479,6 +112850,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -112633,6 +113005,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC17",
@@ -112783,6 +113156,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC18",
@@ -112999,6 +113373,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -113213,6 +113588,7 @@
         ],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -113368,6 +113744,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -113524,6 +113901,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -113746,6 +114124,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -113965,6 +114344,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -114117,6 +114497,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -114344,6 +114725,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -114498,6 +114880,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -114716,6 +115099,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -114873,6 +115257,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -115029,6 +115414,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -115442,6 +115828,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -115598,6 +115985,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -115754,6 +116142,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -115975,6 +116364,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -116131,6 +116521,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -116290,6 +116681,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -116444,6 +116836,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -116598,6 +116991,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -116754,6 +117148,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -116908,6 +117303,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC19",
@@ -117185,6 +117581,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -117406,6 +117803,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -117495,6 +117893,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -117650,6 +118049,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -117802,6 +118202,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -117954,6 +118355,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -118106,6 +118508,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -118256,6 +118659,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -118472,6 +118876,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -118688,6 +119093,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -118840,6 +119246,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -118992,6 +119399,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -119146,6 +119554,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC21",
@@ -119296,6 +119705,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -119448,6 +119858,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -119604,6 +120015,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -119758,6 +120170,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -119912,6 +120325,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -120066,6 +120480,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -120220,6 +120635,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -120442,6 +120858,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -120597,6 +121014,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -120753,6 +121171,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -120974,6 +121393,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -121128,6 +121548,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -121282,6 +121703,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -121436,6 +121858,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -121592,6 +122015,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -121748,6 +122172,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -121904,6 +122329,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -122122,6 +122548,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -122276,6 +122703,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -122497,6 +122925,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -122651,6 +123080,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -122805,6 +123235,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -122959,6 +123390,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -123111,6 +123543,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -123265,6 +123698,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -123421,6 +123855,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -123575,6 +124010,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -123793,6 +124229,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -123947,6 +124384,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -124101,6 +124539,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -124255,6 +124694,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -124474,6 +124914,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -124628,6 +125069,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -124782,6 +125224,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -124936,6 +125379,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -125090,6 +125534,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -125308,6 +125753,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -125462,6 +125908,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -125616,6 +126063,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -125770,6 +126218,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -125924,6 +126373,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -126078,6 +126528,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -126297,6 +126748,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -126451,6 +126903,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -126607,6 +127060,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -126761,6 +127215,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -126915,6 +127370,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -127067,6 +127523,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "4d8",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "XX Aniversari dels Arreplegats",
+            "data": "17 de desembre de 2015<br>(el 22/12/2016 hi fan el 4d8)",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -127285,6 +127753,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -127439,6 +127908,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -127658,6 +128128,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -127876,6 +128347,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -128030,6 +128502,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -128184,6 +128657,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -128338,6 +128812,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -128492,6 +128967,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -128649,6 +129125,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -128803,6 +129280,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -128957,6 +129435,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -129111,6 +129590,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -129265,6 +129745,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -129419,6 +129900,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -129573,6 +130055,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -129790,6 +130273,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -129944,6 +130428,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -130098,6 +130583,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -130252,6 +130738,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -130404,6 +130891,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -130558,6 +131046,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -130712,6 +131201,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -130866,6 +131356,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -130979,6 +131470,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -131133,6 +131625,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -131287,6 +131780,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -131441,6 +131935,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -131595,6 +132090,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -131749,6 +132245,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -131903,6 +132400,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -132055,6 +132553,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -132209,6 +132708,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -132363,6 +132863,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -132517,6 +133018,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -132669,6 +133171,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -132821,6 +133324,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -132975,6 +133479,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -133127,6 +133632,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -133281,6 +133787,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -133433,6 +133940,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -133587,6 +134095,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -133741,6 +134250,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -133895,6 +134405,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -134049,6 +134560,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -134203,6 +134715,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -134421,6 +134934,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -134575,6 +135089,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -134729,6 +135244,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -134883,6 +135399,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -135101,6 +135618,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -135255,6 +135773,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -135537,6 +136056,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -135691,6 +136211,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -135845,6 +136366,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -135999,6 +136521,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -136153,6 +136676,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -136307,6 +136831,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -136461,6 +136986,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -136679,6 +137205,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -136833,6 +137360,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -136987,6 +137515,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -137205,6 +137734,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -137359,6 +137889,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -137513,6 +138044,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -137731,6 +138263,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -137949,6 +138482,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -138103,6 +138637,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -138257,6 +138792,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -138409,6 +138945,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -138563,6 +139100,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -138717,6 +139255,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -138935,6 +139474,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -139089,6 +139629,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -139243,6 +139784,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -139397,6 +139939,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -139553,6 +140096,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -139707,6 +140251,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -139859,6 +140404,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -140013,6 +140559,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -140167,6 +140714,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -140321,6 +140869,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -140475,6 +141024,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -140629,6 +141179,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -140783,6 +141334,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -140937,6 +141489,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -141091,6 +141644,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -141252,6 +141806,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -141471,6 +142026,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -141753,6 +142309,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -141908,6 +142465,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -142062,6 +142620,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -142216,6 +142775,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -142372,6 +142932,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -142526,6 +143087,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -142680,6 +143242,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -142834,6 +143397,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Pataquers de la URV",
+            "diada": "Diada d’hivern dels Pataquers",
+            "data": "11 de desembre de 2025 (el 10/12/2026 hi fan el 4d8)",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -142988,6 +143563,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -143142,6 +143718,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -143489,6 +144066,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -143643,6 +144221,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -143797,6 +144376,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -143951,6 +144531,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -144105,6 +144686,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -144259,6 +144841,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -144537,6 +145120,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -144691,6 +145275,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -144909,6 +145494,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -145063,6 +145649,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -145217,6 +145804,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -145435,6 +146023,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -145720,6 +146309,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -145939,6 +146529,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -146093,6 +146684,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -146247,6 +146839,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -146401,6 +146994,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -146555,6 +147149,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -146709,6 +147304,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -146863,6 +147459,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -147017,6 +147614,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -147235,6 +147833,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -147389,6 +147988,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -147543,6 +148143,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -147697,6 +148298,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -147851,6 +148453,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -148005,6 +148608,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -148159,6 +148763,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -148311,6 +148916,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -148465,6 +149071,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -148619,6 +149226,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -148771,6 +149379,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -148925,6 +149534,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -149079,6 +149689,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -149233,6 +149844,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -149387,6 +149999,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -149541,6 +150154,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -149695,6 +150309,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -149913,6 +150528,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -150067,6 +150683,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -150221,6 +150838,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -150375,6 +150993,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -150529,6 +151148,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -150683,6 +151303,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -150835,6 +151456,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -150987,6 +151609,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -151141,6 +151764,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -151360,6 +151984,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -151514,6 +152139,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -151733,6 +152359,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -151887,6 +152514,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -152041,6 +152669,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -152195,6 +152824,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -152347,6 +152977,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -152501,6 +153132,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -152655,6 +153287,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -152809,6 +153442,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -152961,6 +153595,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -153116,6 +153751,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -153334,6 +153970,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -153488,6 +154125,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -153642,6 +154280,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -153796,6 +154435,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -153950,6 +154590,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -154023,7 +154664,70 @@
           "Bordegassos de Vilanova"
         ],
         "monuments": [],
-        "murals": [],
+        "murals": [
+          {
+            "emplaçament": "",
+            "motiu": "Ventall amb decoració dels Bordegassos penjat a la Rambla durant la Festa Major.",
+            "colla": "Bordegassos de Vilanova",
+            "localitzacio": "Ventall",
+            "material": "Penjat",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "fotos/carrers/MC48.jpeg",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "carrers": []
       }
     },
@@ -154104,6 +154808,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -154258,6 +154963,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -154412,6 +155118,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -154566,6 +155273,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -154720,6 +155428,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -154872,6 +155581,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -155026,6 +155736,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -155180,6 +155891,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -155334,6 +156046,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -155488,6 +156201,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -155643,6 +156357,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -155795,6 +156510,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -156013,6 +156729,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -156167,6 +156884,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -156321,6 +157039,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -156475,6 +157194,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -156695,6 +157415,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -156849,6 +157570,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -157003,6 +157725,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -157157,6 +157880,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -157311,6 +158035,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -157465,6 +158190,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -157620,6 +158346,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -157774,6 +158501,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -157926,6 +158654,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -158080,6 +158809,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -158234,6 +158964,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -158388,6 +159119,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -158542,6 +159274,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -158760,6 +159493,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -158915,6 +159649,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -159069,6 +159804,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -159223,6 +159959,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -159377,6 +160114,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -159531,6 +160269,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -159685,6 +160424,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -159839,6 +160579,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -159993,6 +160734,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -160147,6 +160889,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -160301,6 +161044,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -160455,6 +161199,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -160609,6 +161354,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -160763,6 +161509,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -160917,6 +161664,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -161071,6 +161819,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -161225,6 +161974,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -161379,6 +162129,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -161533,6 +162284,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -161687,6 +162439,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -161841,6 +162594,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -161995,6 +162749,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -162147,6 +162902,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -162301,6 +163057,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -162455,6 +163212,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -162609,6 +163367,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -162763,6 +163522,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -162917,6 +163677,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -163071,6 +163832,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -163225,6 +163987,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -163379,6 +164142,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -163599,6 +164363,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -163753,6 +164518,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -163907,6 +164673,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -164125,6 +164892,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -164279,6 +165047,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -164431,6 +165200,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -164649,6 +165419,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -164867,6 +165638,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -165021,6 +165793,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -165175,6 +165948,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -165329,6 +166103,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -165483,6 +166258,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -165646,6 +166422,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -165800,6 +166577,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -165954,6 +166732,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -166108,6 +166887,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -166262,6 +167042,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -166416,6 +167197,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -166570,6 +167352,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -166724,6 +167507,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -166878,6 +167662,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -167032,6 +167817,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -167186,6 +167972,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -167340,6 +168127,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -167494,6 +168282,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -167648,6 +168437,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -167802,6 +168592,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -167956,6 +168747,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "X Diada d’hivern dels Trempats",
+            "data": "27 de novembre de 2025",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -168026,6 +168829,7 @@
         ],
         "colles": [],
         "colles_relacionades": [
+          "Arreplegats de la Zona Universitària",
           "Trempats de la UPF"
         ],
         "monuments": [],
@@ -168110,6 +168914,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -168264,6 +169069,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -168419,6 +169225,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -168573,6 +169380,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -168731,6 +169539,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Pataquers de la URV",
+            "diada": "Sant Tolomet",
+            "data": "12 de novembre de 2025",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -168885,6 +169705,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -169039,6 +169860,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -169257,6 +170079,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -169346,6 +170169,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -169502,6 +170326,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -169658,6 +170483,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -169814,6 +170640,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -169968,6 +170795,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -170124,6 +170952,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -170278,6 +171107,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -170432,6 +171262,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -170588,6 +171419,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [
           {
@@ -170744,6 +171576,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -170857,6 +171690,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -170993,6 +171827,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -171147,6 +171982,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -171297,6 +172133,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -171451,6 +172288,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -171605,6 +172443,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -171759,6 +172598,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -171913,6 +172753,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [
           {
             "id": "AC25",
@@ -172063,6 +172904,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -172220,24 +173062,24 @@
             "falcons": "",
             "fotos": [
               {
+                "url": "fotos/plaques/PC242.jpg",
+                "text": "",
+                "font": "Cedida per Laia Garcia, cap de colla dels Xoriguers.",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
                 "url": "",
-                "text": "Menció a Instagram @xoriguersudg",
+                "text": "Menció de la descoberta de la placa a Instagram @xoriguersudg",
                 "font": "",
                 "font_url": "",
                 "autor": "",
                 "llicencia": "",
                 "llicencia_url": "",
                 "enllac_extern": "https://www.instagram.com/p/DgmzjxqN4UM/"
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
               },
               {
                 "url": "",
@@ -172275,6 +173117,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Xoriguers de la UdG",
+            "diada": "Diada de primavera dels Xoriguers",
+            "data": "14 de maig de 2026",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
@@ -172364,6 +173218,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -172518,6 +173373,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "4d8",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "Diada de primavera dels Xoriguers",
+            "data": "14 de maig de 2015",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -172588,6 +173455,7 @@
         ],
         "colles": [],
         "colles_relacionades": [
+          "Arreplegats de la Zona Universitària",
           "Xoriguers de la UdG"
         ],
         "monuments": [],
@@ -172672,6 +173540,7 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -172766,10 +173635,10 @@
         "nom": "Aparcament Hort del Carme",
         "poblacio": "Valls",
         "comarca": "Alt Camp",
-        "territori": "PENDENT",
+        "territori": "",
         "pais": "",
         "adreca": "",
-        "castells": "",
+        "castells": "Sí",
         "muixerangues": "",
         "falcons": "",
         "altres": "",
@@ -172829,11 +173698,25 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "4d8",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "Macro Diada de Sant Tolomet ",
+            "data": "16 de novembre de 2023",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
         "colles": [],
-        "colles_relacionades": [],
+        "colles_relacionades": [
+          "Arreplegats de la Zona Universitària"
+        ],
         "monuments": [],
         "murals": [],
         "carrers": []
@@ -172853,10 +173736,10 @@
         "nom": "Plaça de la Universitat",
         "poblacio": "Barcelona (Eixample)",
         "comarca": "Barcelonès",
-        "territori": "PENDENT",
+        "territori": "",
         "pais": "",
         "adreca": "",
-        "castells": "",
+        "castells": "Sí",
         "muixerangues": "",
         "falcons": "",
         "altres": "",
@@ -172916,11 +173799,26 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "4d8, 3d8f, 2d8fm(c)<br>(Pataquers fa el 3d8f i Arreplegats els tres castells)",
+            "colla": "Arreplegats de la Zona Universitària, Pataquers de la URV",
+            "diada": "Macro Diada del 30è aniversari dels Arreplegats",
+            "data": "20 de novembre de 2025",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
         "colles": [],
-        "colles_relacionades": [],
+        "colles_relacionades": [
+          "Arreplegats de la Zona Universitària",
+          "Pataquers de la URV"
+        ],
         "monuments": [],
         "murals": [],
         "carrers": []
@@ -172940,10 +173838,10 @@
         "nom": "Fira de Sabadell",
         "poblacio": "Sabadell",
         "comarca": "Vallès Occidental",
-        "territori": "PENDENT",
+        "territori": "",
         "pais": "",
         "adreca": "",
-        "castells": "",
+        "castells": "Sí",
         "muixerangues": "",
         "falcons": "",
         "altres": "",
@@ -173003,11 +173901,26 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "4d8 (Arreplegats), 4d8f(c) (Ganàpìes)",
+            "colla": "Arreplegats de la Zona Universitària, Ganàpies de la UAB",
+            "diada": "XXVI Diada d’hivern dels Ganàpies",
+            "data": "11 de desembre de 2025",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
         "colles": [],
-        "colles_relacionades": [],
+        "colles_relacionades": [
+          "Arreplegats de la Zona Universitària",
+          "Ganàpies de la UAB"
+        ],
         "monuments": [],
         "murals": [],
         "carrers": []
@@ -173027,10 +173940,10 @@
         "nom": "Parc del Fòrum",
         "poblacio": "Barcelona (Sant Martí)",
         "comarca": "Barcelonès",
-        "territori": "PENDENT",
+        "territori": "",
         "pais": "",
         "adreca": "",
-        "castells": "",
+        "castells": "Sí",
         "muixerangues": "",
         "falcons": "",
         "altres": "",
@@ -173090,11 +174003,25 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "III Diada de primavera dels Engrescats",
+            "data": "12 de maig de 2016",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
         "colles": [],
-        "colles_relacionades": [],
+        "colles_relacionades": [
+          "Arreplegats de la Zona Universitària"
+        ],
         "monuments": [],
         "murals": [],
         "carrers": []
@@ -173114,10 +174041,10 @@
         "nom": "Eix Central (UAB)",
         "poblacio": "Cerdanyola del Vallès (Bellaterra)",
         "comarca": "Vallès Occidental",
-        "territori": "PENDENT",
+        "territori": "",
         "pais": "",
         "adreca": "",
-        "castells": "",
+        "castells": "Sí",
         "muixerangues": "",
         "falcons": "",
         "altres": "",
@@ -173177,11 +174104,25 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f(c)",
+            "colla": "Arreplegats de la Zona Universitària",
+            "diada": "XXVII Diada d’hivern dels Ganàpies",
+            "data": "16 de desembre de 2021",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
         "colles": [],
-        "colles_relacionades": [],
+        "colles_relacionades": [
+          "Arreplegats de la Zona Universitària"
+        ],
         "monuments": [],
         "murals": [],
         "carrers": []
@@ -173201,10 +174142,10 @@
         "nom": "Plaça del Coneixament (UAB)",
         "poblacio": "Cerdanyola del Vallès (Bellaterra)",
         "comarca": "Vallès Occidental",
-        "territori": "PENDENT",
+        "territori": "",
         "pais": "",
         "adreca": "",
-        "castells": "",
+        "castells": "Sí",
         "muixerangues": "",
         "falcons": "",
         "altres": "",
@@ -173264,11 +174205,25 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Ganàpies de la UAB",
+            "diada": "Diada de primavera dels Ganàpies",
+            "data": "18 de maig de 2023",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
         "colles": [],
-        "colles_relacionades": [],
+        "colles_relacionades": [
+          "Ganàpies de la UAB"
+        ],
         "monuments": [],
         "murals": [],
         "carrers": []
@@ -173288,10 +174243,10 @@
         "nom": "Plaça de l’Acadèmia",
         "poblacio": "Cerdanyola del Vallès (Bellaterra)",
         "comarca": "Vallès Occidental",
-        "territori": "PENDENT",
+        "territori": "",
         "pais": "",
         "adreca": "",
-        "castells": "",
+        "castells": "Sí",
         "muixerangues": "",
         "falcons": "",
         "altres": "",
@@ -173351,11 +174306,26 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Arreplegats de la Zona Universitària, Ganàpies de la UAB",
+            "diada": "XXXè Aniversari dels Ganàipies",
+            "data": "13 de març de 2025",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [],
         "colles": [],
-        "colles_relacionades": [],
+        "colles_relacionades": [
+          "Arreplegats de la Zona Universitària",
+          "Ganàpies de la UAB"
+        ],
         "monuments": [],
         "murals": [],
         "carrers": []
@@ -173438,6 +174408,18 @@
         "places9": [],
         "placesge": [],
         "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Pataquers de la URV",
+            "diada": "Diada d’hivern dels Llunàtics",
+            "data": "4 de desembre de 2025",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
@@ -173508,10 +174490,241 @@
         ],
         "colles": [],
         "colles_relacionades": [
+          "Pataquers de la URV",
           "Llunàtics UPC Vilanova"
         ],
         "monuments": [],
         "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2567213839810165,
+          41.11626573150883
+        ]
+      },
+      "properties": {
+        "id": "LC816",
+        "nom": "Antiga peixateria (local CJXT)",
+        "poblacio": "Tarragona",
+        "comarca": "Tarragonès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "Sí",
+        "muixerangues": "",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [
+          {
+            "castell": "3d8f",
+            "colla": "Pataquers de la URV",
+            "diada": "Diada d’hivern dels Pataquers<br>(a l’interior del local per la pluja)",
+            "data": "12 de desembre de 2024",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": []
+          }
+        ],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Colla Jove Xiquets de Tarragona",
+            "fundacio": "1979",
+            "inactiva": "",
+            "maxim_castell": "4d9(c) (2017), 3d10fm (2016), 4d10fm(c) (2026)",
+            "web": "https://jovedetarragona.cat/",
+            "padrines": "Brivalls de Cornudella.",
+            "altres": "💜 Primera colla en fer un castell de 10 amb una dona de cap de colla (Gina Fort, 3d10fm, 30/08/2026).\n🎨 A la categoria “murals” podeu veure fotos de murals en el local de la colla.",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Pataquers de la URV",
+          "Colla Jove Xiquets de Tarragona"
+        ],
+        "monuments": [],
+        "murals": [
+          {
+            "emplaçament": "Local CJXT",
+            "motiu": "Pintura a la porta del local (data foto 2023)",
+            "colla": "Colla Jove Xiquets de Tarragona",
+            "localitzacio": "Pintura",
+            "material": "Paret",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "fotos/colles/CC185.jpg",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "carrers": []
       }
     }

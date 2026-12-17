@@ -168,7 +168,8 @@ html, body, #map {
 
     box-sizing: border-box;
 
-    overflow: hidden;
+    overflow-y: auto;
+    overflow-x: hidden;
 
 }
 #filtres label {
@@ -425,6 +426,11 @@ html, body, #map {
 
         background: white;
     }
+#filtres:not(.informacioOberta) {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
 
 }
 
@@ -518,11 +524,11 @@ html, body, #map {
 
 <div class="grupFiltres">
 
-    <div class="capcaleraGrup" onclick="alternarGrup('grupFites')">
-        PATRIMONI IMMATERIAL <span>▾</span>
-    </div>
+    <div class="capcaleraGrup" onclick="alternarGrup('grupPlacesCastelleres')">
+    PLACES CASTELLERES <span>▸</span>
+</div>
 
-    <div id="grupFites" class="contingutGrup">
+<div id="grupPlacesCastelleres" class="contingutGrup tancat">
 
         <label>
             <input type="checkbox" id="f9">
@@ -540,27 +546,40 @@ html, body, #map {
         </label>
 
         <label>
+            <input type="checkbox" id="f8u">
+            8️⃣ Places de 8 universitàries 🎓
+        </label>
+
+        <label>
             <input type="checkbox" id="finfoantiga">
             📜 Fites s. XIX
-        </label>
-
-        <label>
-            <input type="checkbox" id="fpcaminant">
-           🎊 Cercaviles, processons i pilars caminant
-        </label>
-
-
-
-        <label>
-            <input type="checkbox" id="fmesinfo">
-            ℹ️ Diades i altres dades
         </label>
 
     </div>
 
 
+    <div class="capcaleraGrup" onclick="alternarGrup('grupActuacions')">
+        ACTUACIONS <span>▸</span>
+    </div>
+
+    <div id="grupActuacions" class="contingutGrup tancat">
+
+        <label>
+            <input type="checkbox" id="fpcaminant">
+            🎊 Cercaviles, processons i pilars caminant
+        </label>
+        
+        <label>
+            <input type="checkbox" id="fmesinfo">
+            ℹ️ Diades i altres dades
+        </label>
+
+
+    </div>
+
+
     <div class="capcaleraGrup" onclick="alternarGrup('grupPatrimoni')">
-        PATRIMONI FÍSIC <span>▸</span>
+        PLAQUES I MONUMENTS <span>▸</span>
     </div>
 
     <div id="grupPatrimoni" class="contingutGrup tancat">
@@ -575,6 +594,13 @@ html, body, #map {
             🏛️ Monuments
         </label>
         
+        </div>
+        <div class="capcaleraGrup" onclick="alternarGrup('grupMurals')">
+        ALTRES ELEMENTS <span>▸</span>
+    </div>
+    
+    <div id="grupMurals" class="contingutGrup tancat">
+
         <label>
             <input type="checkbox" id="fmurals">
            🎨 Murals i altres elements
@@ -644,18 +670,16 @@ html, body, #map {
 
    
     <p>
-        Hi trobaràs diferents tipus d'elements patrimonials dividits en 3 categories;<b> Patrimoni Immaterial, Patrimoni Físic i Colles</b>:
+        Hi trobaràs diferents tipus d'elements patrimonials dividits en 5 categories;<b> Places castelleres, Actuacions, Plaques i Monuments, Altres Elements, i Colles</b>:
     </p>
 
     <p>
-     <strong>El Patrimoni Immaterial ens mostra construccions alçades en la localització, fites històriques i dades sobre actuacions: </strong>
+     <strong>PLACES CASTELLERES: </strong>
     </p>
-
-
-    
+  
     <p>
-        <strong>9️⃣ Places de 9, ⭐ de Gamma Extra i 🔟 Places de 10</strong><br>
-        Places on s'han assolit castells de 9 pisos, de 10 pisos o de gamma extra (incloent-hi 9d8) en els segles XX i XXI. S'especifiquen tots els castells del nivell realitzats en la primera diada on es va assolir la categoria, i les colles que els van fer.
+        <strong>9️⃣ Places de 9, ⭐ de Gamma Extra, 🔟 Places de 10 i 8️⃣ Places de 8 universitàries 🎓</strong><br>
+        Places on s'han assolit castells de 9 pisos, de 10 pisos o de gamma extra (incloent-hi 9d8) en els segles XX i XXI. S'especifiquen tots els castells del nivell realitzats en la primera diada on es va assolir la categoria, i les colles que els van fer. <br> També es mostren les places on alguna colla universitària hi ha fet castells de 8, i en el cas que el primer castell de 8 fos folrat, s'especifica també la data del primer castell de 8 sense folre.
     </p>
     
     <p>
@@ -663,6 +687,10 @@ html, body, #map {
        Places de 9 i de gamma extra documentades al segle XIX (hem agafat les dades de l'Enciclopèdia Castellera com a font més fiable en aquest punt).
     </p>
     
+    <p>
+     <strong>ACTUACIONS: </strong>
+    </p>
+  
 <p>
 <strong>⛪ Processons, 🎉 cercaviles i 🚶 Pilars caminant</strong><br>
        Recull d'actuacions singulars que no són estàtiques; processons, cercaviles, pilars caminant, etc. especificant informació sobre les colles que hi participen, data aproximada, distància recorreguda pels pilars, etc.
@@ -675,10 +703,8 @@ html, body, #map {
 
 
  <p>
-     <strong>El Patrimoni Físic ens mostra elements físics relacionats amb les torres humanes presents en la localització: </strong>
+     <strong>PLAQUES I MONUMENTS: </strong>
     </p>
-
-
 
     <p>
         <strong>🪧 Plaques commemoratives</strong><br>
@@ -690,8 +716,13 @@ html, body, #map {
         Monuments i altres elements commemoratius. Amb informació sobre l'any d'inauguració, autor, etc.
     </p>
 
+ <p>
+     <strong>ALTRES ELEMENTS: </strong>
+    </p>
+
+
 <p>
-        <strong>🎨 Murals i altres elements</strong><br>
+        <strong>🎨 Murals i altres elements artístics</strong><br>
         Elements visuals (murals, pintures, mosaics...) presents en la localització, molts cops s'especifica la data de creació o data de foto, doncs poden alterar-se amb el temps.
     </p>
 
@@ -701,7 +732,7 @@ html, body, #map {
     </p>
 
  <p>
-     <strong>Colles ens mostra informació sobre les agrupacions que fan torres humanes: </strong>
+     <strong>COLLES ens mostra informació sobre les agrupacions que fan torres humanes: </strong>
     </p>
 
 
@@ -860,6 +891,7 @@ var algunElementPatrimonial =
     document.getElementById("f9").checked ||
     document.getElementById("fge").checked ||
     document.getElementById("f10").checked ||
+    document.getElementById("f8u").checked ||
     document.getElementById("finfoantiga").checked ||
     document.getElementById("fpcaminant").checked ||
     document.getElementById("fplaques").checked ||
@@ -1137,7 +1169,53 @@ if (
     '</svg>';
 }
 
+// PLACES DE 8 UNIVERSITÀRIES
 
+var hiHaPlaça8u = p.places8u.some(function (plaça) {
+
+    // FILTRE PER COLLA
+    if (collaCerca) {
+
+        var coincideixColla =
+            (plaça.colla || "")
+                .split(",")
+                .map(function (c) {
+                    return c.trim();
+                })
+                .includes(collaCerca);
+
+        if (!coincideixColla) {
+            return false;
+        }
+    }
+
+    return plaça.castells === "Sí";
+
+});
+
+if (
+    document.getElementById("f8u").checked &&
+    document.getElementById("fcastells").checked &&
+    hiHaPlaça8u
+) {
+
+    icona +=
+        '<svg width="22" height="22" viewBox="0 0 24 24" ' +
+        'xmlns="http://www.w3.org/2000/svg">' +
+
+        // Cercle blau
+        '<circle cx="12" cy="12" r="12" fill="#c62828"/>' +
+
+        // Número 8u blanc
+        '<text x="12" y="16" ' +
+        'text-anchor="middle" ' +
+        'font-family="Arial, sans-serif" ' +
+        'font-size="14" ' +
+        'font-weight="bold" ' +
+        'fill="white">8u</text>' +
+
+        '</svg>';
+}
 
 
 
@@ -2745,7 +2823,10 @@ function compleixFiltres(p) {
 
     var f10 =
         document.getElementById("f10").checked;
-
+        
+    var f8u =
+        document.getElementById("f8u").checked;
+        
     var fplaques =
         document.getElementById("fplaques").checked;
 
@@ -2775,6 +2856,7 @@ function compleixFiltres(p) {
         f9 ||
         fge ||
         f10 ||
+        f8u ||
         finfoantiga ||
         fpcaminant ||
         fmesinfo ||
@@ -2980,7 +3062,40 @@ return (
 
     }
 
+    // -------------------------------------------------------------
+    // PLACES DE 8 UNIVERSITÀRIES
+    // -------------------------------------------------------------
 
+    if (f8u) {
+
+        var hiHaPlaça8uFiltrada =
+            p.places8u.some(function(plaça) {
+
+                if (
+                    collaCerca &&
+                    (
+                        !plaça.colla ||
+                        !plaça.colla
+                            .split(",")
+                            .map(function(c) {
+                                return c.trim();
+                            })
+                            .includes(collaCerca)
+                    )
+                ) {
+                    return false;
+                }
+
+                return compleixTradicio(plaça);
+
+            });
+
+
+        if (hiHaPlaça8uFiltrada) {
+            categoriaSeleccionada = true;
+        }
+
+    }
 
 
     // -------------------------------------------------------------
@@ -3966,6 +4081,168 @@ var plaquesFiltrades = p.plaques.filter(function(placa) {
         return false;
 
     });       
+
+if (p.places8u.length) {
+
+    html += "<li><b>🎓 Plaça de 8 universitària</b></li>";
+
+    html += "<ul>";
+
+    var places8uFiltrades = p.places8u.filter(function(placa) {
+
+        if (
+            document.getElementById("fcastells").checked &&
+            placa.castells === "Sí"
+        ) {
+            return true;
+        }
+
+        if (
+            document.getElementById("fmuixerangues").checked &&
+            placa.muixerangues === "Sí"
+        ) {
+            return true;
+        }
+
+        if (
+            document.getElementById("ffalcons").checked &&
+            placa.falcons === "Sí"
+        ) {
+            return true;
+        }
+
+        return false;
+
+    });
+
+
+    places8uFiltrades.forEach(function(placa) {
+
+        html += "<li>";
+
+        html += "<strong>" +
+            placa.castell +
+            " - " +
+            placa.colla +
+            "</strong>";
+
+        if (placa.diada || placa.data) {
+
+            html += "<br>" +
+                (placa.diada || "");
+
+            if (placa.diada && placa.data) {
+                html += " · ";
+            }
+
+            html += (placa.data || "");
+
+        }
+
+        if (placa.fotos && placa.fotos.length) {
+
+            placa.fotos.forEach(function(foto) {
+
+                if (foto.url && foto.url.trim()) {
+
+                    html += "<br><br>";
+
+                    if (foto.text && foto.text.trim()) {
+
+                        html += "<em>" +
+                            foto.text +
+                            "</em><br>";
+
+                    }
+
+                    html += "<a href=\"" +
+                        foto.url +
+                        "\" target=\"_blank\">" +
+                        "<img src=\"" +
+                        foto.url +
+                        "\" style=\"max-width:100%; height:auto;\">" +
+                        "</a>";
+
+                    if (foto.autor && foto.autor.trim()) {
+
+                        html += "<br><strong>Autor/a de la foto:</strong> " +
+                            foto.autor;
+
+                    }
+
+                    if (foto.font && foto.font.trim()) {
+
+                        html += "<br><strong>Font:</strong> ";
+
+                        if (foto.font_url && foto.font_url.trim()) {
+
+                            html += "<a href=\"" +
+                                foto.font_url +
+                                "\" target=\"_blank\">" +
+                                foto.font +
+                                "</a>";
+
+                        } else {
+
+                            html += foto.font;
+
+                        }
+
+                    }
+
+                    if (foto.llicencia && foto.llicencia.trim()) {
+
+                        html += "<br><strong>Llicència:</strong> ";
+
+                        if (foto.llicencia_url && foto.llicencia_url.trim()) {
+
+                            html += "<a href=\"" +
+                                foto.llicencia_url +
+                                "\" target=\"_blank\">" +
+                                foto.llicencia +
+                                "</a>";
+
+                        } else {
+
+                            html += foto.llicencia;
+
+                        }
+
+                    }
+
+                }
+
+                else if (
+                    foto.enllac_extern &&
+                    foto.enllac_extern.trim()
+                ) {
+
+                    var textEnllac =
+                        foto.text && foto.text.trim()
+                            ? foto.text
+                            : "Veure fotografia";
+
+                    html += "<br>🔗 " +
+                        "<a href=\"" +
+                        foto.enllac_extern +
+                        "\" target=\"_blank\">" +
+                        textEnllac +
+                        "</a>";
+
+                }
+
+            });
+
+        }
+
+        html += "</li>";
+
+    });
+
+    html += "</ul>";
+
+}
+
 
 // FITES S. XIX
 
@@ -6043,6 +6320,7 @@ if (comptador) {
     "f9",
     "fge",
     "f10",
+    "f8u",
     "finfoantiga",
     "fpcaminant",
     "fplaques",
@@ -6771,7 +7049,189 @@ if (
     html += "</ul>";
 
 }
-    
+
+var places8uFiltrades = p.places8u.filter(function (placa) {
+
+    // FILTRE PER COLLA
+
+    if (collaCerca) {
+
+        var coincideixColla =
+            placa.colla
+                .split(",")
+                .map(function (c) {
+                    return c.trim();
+                })
+                .includes(collaCerca);
+
+        if (!coincideixColla) {
+            return false;
+        }
+    }
+
+    // FILTRE PER TRADICIÓ
+
+    if (
+        document.getElementById("fcastells").checked &&
+        placa.castells === "Sí"
+    ) {
+        return true;
+    }
+
+    if (
+        document.getElementById("fmuixerangues").checked &&
+        placa.muixerangues === "Sí"
+    ) {
+        return true;
+    }
+
+    if (
+        document.getElementById("ffalcons").checked &&
+        placa.falcons === "Sí"
+    ) {
+        return true;
+    }
+
+    return false;
+
+});
+
+
+if (
+    places8uFiltrades.length &&
+    mostrarSeccioPopup("f8u")
+) {
+    html += "<li><b>🎓 Plaça de 8 universitària</b></li>";
+
+    html += "<ul>";
+
+    places8uFiltrades.forEach(function(placa) {
+
+        html += "<li>";
+
+        html += "<strong>" +
+            placa.castell +
+            " - " +
+            placa.colla +
+            "</strong>";
+
+        if (placa.diada || placa.data) {
+
+            html += "<br>" +
+                (placa.diada || "");
+
+            if (placa.diada && placa.data) {
+                html += " · ";
+            }
+
+            html += (placa.data || "");
+
+        }
+
+        if (placa.fotos && placa.fotos.length) {
+
+            placa.fotos.forEach(function(foto) {
+
+                if (foto.url && foto.url.trim()) {
+
+                    html += "<br><br>";
+
+                    if (foto.text && foto.text.trim()) {
+
+                        html += "<em>" +
+                            foto.text +
+                            "</em><br>";
+
+                    }
+
+                    html += "<a href=\"" +
+                        foto.url +
+                        "\" target=\"_blank\">" +
+                        "<img src=\"" +
+                        foto.url +
+                        "\" style=\"max-width:100%; height:auto;\">" +
+                        "</a>";
+
+                    if (foto.autor && foto.autor.trim()) {
+
+                        html += "<br><strong>Autor/a de la foto:</strong> " +
+                            foto.autor;
+
+                    }
+
+                    if (foto.font && foto.font.trim()) {
+
+                        html += "<br><strong>Font:</strong> ";
+
+                        if (foto.font_url && foto.font_url.trim()) {
+
+                            html += "<a href=\"" +
+                                foto.font_url +
+                                "\" target=\"_blank\">" +
+                                foto.font +
+                                "</a>";
+
+                        } else {
+
+                            html += foto.font;
+
+                        }
+
+                    }
+
+                    if (foto.llicencia && foto.llicencia.trim()) {
+
+                        html += "<br><strong>Llicència:</strong> ";
+
+                        if (foto.llicencia_url && foto.llicencia_url.trim()) {
+
+                            html += "<a href=\"" +
+                                foto.llicencia_url +
+                                "\" target=\"_blank\">" +
+                                foto.llicencia +
+                                "</a>";
+
+                        } else {
+
+                            html += foto.llicencia;
+
+                        }
+
+                    }
+
+                }
+
+                else if (
+                    foto.enllac_extern &&
+                    foto.enllac_extern.trim()
+                ) {
+
+                    var textEnllac =
+                        foto.text && foto.text.trim()
+                            ? foto.text
+                            : "Veure fotografia";
+
+                    html += "<br>🔗 " +
+                        "<a href=\"" +
+                        foto.enllac_extern +
+                        "\" target=\"_blank\">" +
+                        textEnllac +
+                        "</a>";
+
+                }
+
+            });
+
+        }
+
+        html += "</li>";
+
+    });
+
+    html += "</ul>";
+
+}
+
     
 // FITES S. XIX
 
@@ -7239,6 +7699,7 @@ grupsPcaminant.forEach(function(grup) {
         document.getElementById("f9").checked ||
         document.getElementById("fge").checked ||
         document.getElementById("f10").checked ||
+        document.getElementById("f8u").checked ||
         document.getElementById("finfoantiga").checked ||
         document.getElementById("fpcaminant").checked ||
         document.getElementById("fplaques").checked ||
@@ -9166,6 +9627,7 @@ if (
             document.getElementById("f9").checked ||
             document.getElementById("fge").checked ||
             document.getElementById("f10").checked ||
+            document.getElementById("f8u").checked ||
             document.getElementById("fplaques").checked ||
             document.getElementById("fmonuments").checked ||
             document.getElementById("fcarrers").checked ||
@@ -9177,6 +9639,7 @@ if (
             document.getElementById("f9").checked &&
             document.getElementById("fge").checked &&
             document.getElementById("f10").checked &&
+            document.getElementById("f8u").checked &&
             document.getElementById("fplaques").checked &&
             document.getElementById("fmonuments").checked &&
             document.getElementById("fcarrers").checked &&
@@ -9348,22 +9811,26 @@ document
             var filtres =
                 document.getElementById("filtres");
 
+            var boto =
+                document.getElementById("botoFiltres");
+
             if (
                 filtres.style.display === "none" ||
                 filtres.style.display === ""
             ) {
 
                 filtres.style.display = "block";
+                boto.textContent = "✖ Amaga filtres";
 
             } else {
 
                 filtres.style.display = "none";
+                boto.textContent = "🔍 Filtres";
 
             }
 
         }
     );
-
 
 document
     .getElementById("botoInformacio")
