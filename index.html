@@ -261,119 +261,130 @@ html, body, #map {
 
 @media (max-width: 600px) {
 
+    #botoFiltres {
+        display: block;
+        position: absolute;
+        top: 45px;
+        right: 10px;
+        z-index: 1001;
 
-#botoFiltres {
+        background: white;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        padding: 8px 12px;
+        font-size: 14px;
+    }
 
-    display: block;
-
-    position: absolute;
-
-    top: 45px;
-    right: 10px;
-
-    z-index: 1001;
-
-    background: white;
-
-    border: 1px solid #ccc;
-    border-radius: 5px;
-
-    padding: 8px 12px;
-
-    font-size: 14px;
-
-}
-
-
-
-
-
-
+    /* RECTANGLE DE FILTRES */
 
     #filtres {
+        display: none;
+        position: absolute;
+        top: 65px;
+        right: 10px;
 
-    display: none;
+        width: min(360px, calc(100vw - 20px));
+        max-width: calc(100vw - 20px);
+        box-sizing: border-box;
 
-    position: absolute;
-
-    top: 65px;
-    right: 10px;
-
-    width: 230px;
-    max-width: calc(100vw - 20px);
-    box-sizing: border-box;
-
-    font-size: 14px;
-    padding: 8px;
-
-}
+        font-size: 14px;
+        padding: 10px;
+    }
 
     #filtres h4 {
-
         font-size: 15px;
         margin-top: 4px;
         margin-bottom: 7px;
-
     }
 
     #filtres label {
-
         margin-bottom: 6px;
-
     }
 
     #filtres input[type="checkbox"] {
-
         width: 16px;
         height: 16px;
-
     }
 
     #comptadorLocalitzacions {
-
         font-size: 12px;
-
     }
 
+    /* RECTANGLE AMB INFORMACIÓ OBERTA */
+
+    #filtres.informacioOberta {
+        height: calc(100vh - 95px);
+        height: calc(100dvh - 95px);
+
+        max-height: calc(100vh - 95px);
+        max-height: calc(100dvh - 95px);
+
+        overflow: hidden;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* TEXT DE LA INFORMACIÓ */
+
+    #filtres.informacioOberta #informacioMapa {
+        display: block !important;
+        position: static;
+
+        flex: 1 1 auto;
+        min-height: 0;
+
+        height: auto !important;
+        max-height: none !important;
+
+        overflow-y: auto !important;
+        overflow-x: hidden;
+
+        padding-right: 5px;
+        padding-bottom: 20px;
+        box-sizing: border-box;
+    }
+
+    /* COMPTADOR INFERIOR */
+
+    #filtres.informacioOberta #comptadorLocalitzacions {
+        flex: 0 0 auto;
+
+        position: static;
+        display: block;
+
+        margin-top: 10px;
+        padding-top: 8px;
+
+        background: white;
+    }
+
+    /* EVITAR DESBORDAMENTS DE TEXT I ENLLAÇOS */
+
+    #informacioMapa {
+        overflow-wrap: break-word;
+    }
+
+    #informacioMapa a {
+        overflow-wrap: anywhere;
+    }
+    
+    /* SCROLL VERTICAL DELS MENÚS EN MÒBIL */
+
+#filtres {
+    max-height: calc(100vh - 85px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
+}
 
 #filtres.informacioOberta {
-    height: calc(100vh - 95px);
-    max-height: calc(100vh - 95px);
-    overflow: hidden;
-    box-sizing: border-box;
-
-    display: flex;
-    flex-direction: column;
+    overflow-y: auto;
 }
 
-#filtres.informacioOberta #informacioMapa {
-    display: block !important;
-    position: static;
-
-    height: 110px !important;
-    max-height: 110px !important;
-
-    overflow-y: auto !important;
-    overflow-x: hidden;
-
-    padding-right: 5px;
-    padding-bottom: 20px;
-    box-sizing: border-box;
 }
-
-#filtres.informacioOberta #comptadorLocalitzacions {
-    flex: 0 0 auto;
-
-    position: static;
-    display: block;
-
-    margin-top: 10px;
-    padding-top: 8px;
-
-    background: white;
-}
-}
-
 /* Informació amb scroll només dins del text en ordinador */
 @media (min-width: 601px) {
 
