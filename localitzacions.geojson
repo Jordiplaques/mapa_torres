@@ -11918,7 +11918,7 @@
             "fotos": [
               {
                 "url": "fotos/plaques/PC27.jpeg",
-                "text": "Foto de la placa",
+                "text": "",
                 "font": "",
                 "font_url": "",
                 "autor": "",
@@ -29141,7 +29141,7 @@
         "colles": [
           {
             "nom": "Aficionats de l’Arboç",
-            "fundacio": "Mitjans/finals s.XIX",
+            "fundacio": "Mitjan/finals s.XIX",
             "inactiva": "",
             "maxim_castell": "",
             "web": "",
@@ -40428,7 +40428,7 @@
         "colles": [
           {
             "nom": "Torraires de Montblanc (s.XIX)",
-            "fundacio": "Mitjans/finals s.XIX",
+            "fundacio": "Mitjan/finals s.XIX",
             "inactiva": "",
             "maxim_castell": "castells de 8",
             "web": "",
@@ -54873,8 +54873,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.2437655,
-          41.1140799
+          1.2407836,
+          41.1097295
         ]
       },
       "properties": {
@@ -72157,7 +72157,7 @@
         "colles": [
           {
             "nom": "Aficionats de la Geltrú",
-            "fundacio": "Mitjans/finals s.XIX",
+            "fundacio": "Mitjan/finals s.XIX",
             "inactiva": "",
             "maxim_castell": "",
             "web": "",
@@ -86771,7 +86771,7 @@
             "castell": "3d8f",
             "colla": "Arreplegats de la Zona Universitària",
             "diada": "XXXIè Aniversari dels Arreplegats<br>(canvi d’ubicació per pluja)",
-            "data": "17 de desembre de 2026<br> <b>(fan el 4d8 al pati i el 3d8f a l’interior del local)</b>",
+            "data": "17 de desembre de 2026",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -91805,8 +91805,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.2461992,
-          41.1093704
+          1.243426,
+          41.1104296
         ]
       },
       "properties": {
@@ -92657,7 +92657,7 @@
             "castell": "3d8f (Bergants 2025) – 4d8 (Pataquers 2026)",
             "colla": "Bergants del Campus de Terrassa, Pataquers de la URV",
             "diada": "Diades de primavera i hivern dels Bergants",
-            "data": "22 de maig de 2025  (primer castell de 8) – 3 de desembre de 2026 (primer 4d8)",
+            "data": "22 de maig de 2025/3 de desembre de 2026",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -105810,7 +105810,7 @@
           },
           {
             "nom": "Aficionats del Pla de Cabra",
-            "fundacio": "Mitjans/finals s.XIX",
+            "fundacio": "Mitjan/finals s.XIX",
             "inactiva": "",
             "maxim_castell": "",
             "web": "",
@@ -113236,7 +113236,7 @@
         "colles": [
           {
             "nom": "Aficionats d’El Pont d’Armentera",
-            "fundacio": "Mitjans/finals s.XIX",
+            "fundacio": "Mitjan/finals s.XIX",
             "inactiva": "",
             "maxim_castell": "",
             "web": "",
@@ -114208,7 +114208,7 @@
         "colles": [
           {
             "nom": "Aficionats de Roda de Berà",
-            "fundacio": "Mitjans/finals s.XIX",
+            "fundacio": "Mitjan/finals s.XIX",
             "inactiva": "",
             "maxim_castell": "",
             "web": "",
@@ -127537,10 +127537,10 @@
         "places10": [],
         "places8u": [
           {
-            "castell": "3d8f",
+            "castell": "3d8f (2015) – 4d8 (2016)",
             "colla": "Arreplegats de la Zona Universitària",
-            "diada": "XX Aniversari dels Arreplegats",
-            "data": "17 de desembre de 2015<br><b>(el 22/12/2016 hi fan el 4d8)</b>",
+            "diada": "XX i XXIè Aniversari dels Arreplegats",
+            "data": "17 de desembre de 2015/22 de desembre de 2016",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -143411,10 +143411,10 @@
         "places10": [],
         "places8u": [
           {
-            "castell": "3d8f",
+            "castell": "3d8f (2025) – 4d8 (2026)",
             "colla": "Pataquers de la URV",
             "diada": "Diada d’hivern dels Pataquers",
-            "data": "11 de desembre de 2025<br> <b>(el 10/12/2026 hi fan el 4d8)</b>",
+            "data": "11 de desembre de 2025/10 de desembre de 2026",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
@@ -151848,7 +151848,7 @@
         "colles": [
           {
             "nom": "Aficionats de Vilaverd",
-            "fundacio": "Mitjans/finals s.XIX",
+            "fundacio": "Mitjan/finals s.XIX",
             "inactiva": "",
             "maxim_castell": "",
             "web": "",
@@ -152223,7 +152223,7 @@
         "colles": [
           {
             "nom": "Aficionats de Banyeres del Penedès",
-            "fundacio": "Mitjans/finals s.XIX",
+            "fundacio": "Mitjan/finals s.XIX",
             "inactiva": "",
             "maxim_castell": "",
             "web": "",
@@ -157278,7 +157278,7 @@
         "colles": [
           {
             "nom": "Aficionats d’Albinyana",
-            "fundacio": "2023 (s’havia fet també a mitjans s.XX)",
+            "fundacio": "2023 (s’havia fet també a mitjan s.XX)",
             "inactiva": "",
             "maxim_castell": "castells de 6",
             "web": "",

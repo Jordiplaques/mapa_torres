@@ -447,6 +447,36 @@ html, body, #map {
 }
 
 
+.popup-acordio {
+    margin: 5px 0;
+}
+
+.popup-acordio summary {
+    cursor: pointer;
+    font-weight: bold;
+    list-style: none;
+    display: list-item;
+    list-style-type: disc;
+    margin-left: 0px;
+}
+
+.popup-acordio summary::after {
+    content: " ▸";
+}
+
+.popup-acordio[open] summary::after {
+    content: " ▾";
+}
+
+/* Amplada uniforme dels popups */
+.leaflet-popup-content {
+    min-width: 300px;
+    box-sizing: border-box;
+}
+
+
+
+
 </style>
 
 </head>
@@ -688,7 +718,7 @@ html, body, #map {
     </p>
     
     <p>
-     <strong>ACTUACIONS: </strong>
+     <strong>ACTUACIONS localitza els escenaris de les diverses exhibicions: </strong>
     </p>
   
 <p>
@@ -717,7 +747,7 @@ html, body, #map {
     </p>
 
  <p>
-     <strong>ALTRES ELEMENTS: </strong>
+     <strong>ESPAI URBÀ mostra altres elements relacionats amb les torres humanes: </strong>
     </p>
 
 
@@ -3388,7 +3418,7 @@ return (
 
 
 
-
+ var crearPopupGeneral;
  capaMarcadors = L.geoJSON(data, {
 
     filter: function(feature) {
@@ -3424,9 +3454,109 @@ return (
 
     },
 
-    onEachFeature: function(feature, layer) {
+    onEachFeature: crearPopupGeneral = function(feature, layer) {
 
             var p = feature.properties;
+
+// FILTRAR DADES SEGONS COLLA I TRADICIONS
+
+var tradicionsSeleccionades =
+    document.getElementById("fcastells").checked ||
+    document.getElementById("fmuixerangues").checked ||
+    document.getElementById("ffalcons").checked;
+
+if (collaCerca || tradicionsSeleccionades) {
+
+    p = Object.assign({}, p);
+
+    function coincideixColla(element) {
+
+        if (!element.colla) {
+            return false;
+        }
+
+        return !collaCerca || element.colla.split(",")
+    .map(c => c.trim())
+    .includes(collaCerca.trim());
+
+    }
+
+    function coincideixTradicio(element) {
+
+        return (
+            (document.getElementById("fcastells").checked &&
+                element.castells === "Sí") ||
+
+            (document.getElementById("fmuixerangues").checked &&
+                element.muixerangues === "Sí") ||
+
+            (document.getElementById("ffalcons").checked &&
+                element.falcons === "Sí")
+        );
+
+    }
+
+    var campsPatrimonials = [
+        "places9",
+        "placesge",
+        "places10",
+        "places8u",
+        "infoantiga",
+        "pcaminant",
+        "mesinfo",
+        "plaques",
+        "monuments",
+        "murals",
+        "carrers"
+    ];
+
+    campsPatrimonials.forEach(function(camp) {
+
+        p[camp] = (p[camp] || []).filter(function(element) {
+
+            if (collaCerca && !coincideixColla(element)) {
+                return false;
+            }
+
+            if (tradicionsSeleccionades && !coincideixTradicio(element)) {
+                return false;
+            }
+
+            return true;
+
+        });
+
+    });
+
+    p.colles = (p.colles || []).filter(function(colla) {
+
+        if (collaCerca && colla.nom.trim() !== collaCerca.trim()) {
+            return false;
+        }
+
+        if (tradicionsSeleccionades && !coincideixTradicio(colla)) {
+            return false;
+        }
+
+        return true;
+
+    });
+
+}
+            
+            var algunFiltrePatrimonial =
+    document.getElementById("f9").checked ||
+    document.getElementById("fge").checked ||
+    document.getElementById("f10").checked ||
+    document.getElementById("f8u").checked ||
+    document.getElementById("finfoantiga").checked ||
+    document.getElementById("fpcaminant").checked ||
+    document.getElementById("fmesinfo").checked ||
+    document.getElementById("fplaques").checked ||
+    document.getElementById("fmonuments").checked ||
+    document.getElementById("fmurals").checked ||
+    document.getElementById("fcarrers").checked ||
+    document.getElementById("fcolles").checked;
 
             var html =
                 "<div class='popup'>" +
@@ -3570,8 +3700,10 @@ return (
 
 if (p.places9.length) {
 
-    html += "<li><b>9️⃣ Plaça de 9</b></li>";
-
+    html +=
+        "<details class='popup-acordio'>" +
+        "<summary>9️⃣ Plaça de 9</summary>";
+    
     html += "<ul>";
 
 var places9Filtrades = p.places9.filter(function(placa) {
@@ -3727,12 +3859,15 @@ places9Filtrades.forEach(function(placa) {
     });
 
     html += "</ul>";
+    html += "</details>";
 }           
 
 
 if (p.placesge.length) {
 
-    html += "<li><b>⭐ Plaça de Gamma Extra</b></li>";
+    html +=
+        "<details class='popup-acordio'>" +
+        "<summary>⭐ Plaça de Gamma Extra</summary>";
 
     html += "<ul>";
 
@@ -3889,6 +4024,7 @@ placesgeFiltrades.forEach(function(placa) {
     });
 
     html += "</ul>";
+    html += "</details>";
 }
 
 
@@ -3896,7 +4032,9 @@ placesgeFiltrades.forEach(function(placa) {
 
 if (p.places10.length) {
 
-    html += "<li><b>🔟 Plaça de 10</b></li>";
+    html +=
+        "<details class='popup-acordio'>" +
+        "<summary>🔟 Plaça de 10</summary>";
 
     html += "<ul>";
 
@@ -4052,6 +4190,7 @@ places10Filtrades.forEach(function(placa) {
     });
 
     html += "</ul>";
+    html += "</details>";
 
 }
      
@@ -4084,7 +4223,9 @@ var plaquesFiltrades = p.plaques.filter(function(placa) {
 
 if (p.places8u.length) {
 
-    html += "<li><b>🎓 Plaça de 8 universitària</b></li>";
+    html +=
+        "<details class='popup-acordio'>" +
+        "<summary>🎓 Plaça de 8 universitària</summary>";
 
     html += "<ul>";
 
@@ -4240,6 +4381,7 @@ if (p.places8u.length) {
     });
 
     html += "</ul>";
+    html += "</details>";
 
 }
 
@@ -4278,7 +4420,9 @@ if (p.infoantiga.length) {
 
     if (infoantigaFiltrades.length) {
 
-        html += "<li><b>📜 Fites s.XIX</b></li>";
+         html +=
+        "<details class='popup-acordio'>" +
+        "<summary>📜 Fites s.XIX</summary>";
 
         html += "<ul>";
 
@@ -4396,6 +4540,7 @@ if (p.infoantiga.length) {
         });
 
         html += "</ul>";
+        html += "</details>";
 
     }
 
@@ -4407,6 +4552,9 @@ if (p.infoantiga.length) {
 // -----------------------------------------------------------------
 
 if (p.pcaminant.length) {
+     html +=
+        "<details class='popup-acordio'>" +
+        "<summary>🚶 Pilars caminant, processons i cercaviles</summary>";
 
     // AGRUPAR LES ACTIVITATS PER TIPUS
 
@@ -4463,7 +4611,7 @@ if (p.pcaminant.length) {
                 ? grup.singular
                 : grup.registres.length + " " + grup.plural;
 
-        html += "<li><b>" + titol + "</b>";
+        html += "<div style='margin-top:8px;'><b>" + titol + "</b></div>";
 
         // DADES DE CADA REGISTRE DEL GRUP
 
@@ -4625,6 +4773,8 @@ if (p.pcaminant.length) {
         html += "</li>";
 
     });
+    
+     html += "</details>";
 
 }
 
@@ -4652,9 +4802,16 @@ if (
     // DIADA / DIADES
     // =========================================================
 
-    if (mesinfoAmbData.length === 1) {
+    if (mesinfoAmbData.length) {
 
-        html += "<li><b>🗓️ 1 Diada</b></li>";
+    html +=
+        "<details class='popup-acordio'>" +
+        "<summary>🗓️ " +
+        mesinfoAmbData.length +
+        (mesinfoAmbData.length === 1 ? " Diada" : " Diades") +
+        "</summary>";
+        
+    if (mesinfoAmbData.length === 1) {
 
         html += "<ul>";
 
@@ -4864,11 +5021,6 @@ if (
     } 
     
     else if (mesinfoAmbData.length > 1) {
-
-    html += "<li><b>🗓️ " +
-    mesinfoAmbData.length +
-    (mesinfoAmbData.length === 1 ? " Diada" : " Diades") +
-    "</b></li>";
 
     numeroCarruselDiades++;
 
@@ -5146,6 +5298,9 @@ if (
     html += "</div>";
 }
 
+    html += "</details>";
+
+}
 
     // =========================================================
     // ALTRES DADES (FILES SENSE DATA)
@@ -5153,8 +5308,10 @@ if (
 
     if (mesinfoSenseData.length) {
 
-        html += "<li><b>ℹ️ Altres dades</b></li>";
-
+        html +=
+        "<details class='popup-acordio'>" +
+        "<summary>ℹ️ Altres dades</summary>";
+        
         html += "<ul>";
 
         mesinfoSenseData.forEach(function (mesinfo) {
@@ -5345,6 +5502,7 @@ if (
         });
 
         html += "</ul>";
+        html += "</details>";
 
     }
 
@@ -5356,10 +5514,15 @@ if (
     
 if (plaquesFiltrades.length) {    
 
-    html += "<li><b>🪧 " +
-        plaquesFiltrades.length +
-        (plaquesFiltrades.length === 1 ? " placa" : " plaques") +
-        "</b></li>";
+    var idSeccioPlaques =
+    "seccio-plaques-" + p.id;
+
+html +=
+    "<details class='popup-acordio'>" +
+    "<summary>🪧 " +
+    plaquesFiltrades.length +
+    (plaquesFiltrades.length === 1 ? " placa" : " plaques") +
+    "</summary>";
 
     numeroCarruselPlaques++;
 
@@ -5615,16 +5778,18 @@ plaquesFiltrades.forEach(function(placa, index) {
 
 
     html += "</div>";
+    html += "</details>";
 }
         if (p.monuments.length) {
 
-    html += "<li><b>🏛️ " +
+    html +=
+        "<details class='popup-acordio'>" +
+        "<summary>🏛️ " +
         p.monuments.length +
         (p.monuments.length === 1 ? " monument" : " monuments") +
-        "</b></li>";
+        "</summary>";
 
     html += "<ul>";
-
     p.monuments.forEach(function (monument) {
 
         html += "<li>" +
@@ -5755,16 +5920,19 @@ plaquesFiltrades.forEach(function(placa, index) {
     });
 
     html += "</ul>";
+    html += "</details>";
 }
 
 // MURALS I ALTRES ELEMENTS
 
 if (p.murals.length) {
 
-    html += "<li><b>🎨 Murals i altres elements</b></li>";
+    html +=
+        "<details class='popup-acordio'>" +
+        "<summary>🎨 Murals i altres elements</summary>";
 
     html += "<ul>";
-
+    
     p.murals.forEach(function(mural) {
 
         html += "<li>";
@@ -5879,6 +6047,7 @@ if (p.murals.length) {
     });
 
     html += "</ul>";
+    html += "</details>";
 
 }
 
@@ -5887,10 +6056,12 @@ if (p.murals.length) {
 
    if (p.carrers.length) {
 
-    html += "<li><b>🔎 " +
+    html +=
+        "<details class='popup-acordio'>" +
+        "<summary>🔎 " +
         p.carrers.length +
         (p.carrers.length === 1 ? " Carrer" : " Carrers") +
-        "</b></li>";
+        "</summary>";
 
     html += "<ul>";
 
@@ -6042,6 +6213,7 @@ html += "🔗 " +
     });
 
     html += "</ul>";
+    html += "</details>";
 }
 // -----------------------------------------------------------------
 // COLLES — CARRUSEL
@@ -6049,10 +6221,12 @@ html += "🔗 " +
 
 if (p.colles.length) {
 
-    html += "<li><b>🏠 " +
+    html +=
+        "<details class='popup-acordio'>" +
+        "<summary>🏠 " +
         p.colles.length +
         (p.colles.length === 1 ? " colla" : " colles") +
-        "</b></li>";
+        "</summary>";
 
     // CREEM EL CARRUSEL NOMÉS SI HI HA DUES COLLES O MÉS
     var idCarruselColles = "";
@@ -6282,7 +6456,7 @@ if (p.colles.length) {
         html += "</ul>";
 
     }
-
+html += "</details>";
 }          
 
   if (p.altres) {
@@ -6295,7 +6469,9 @@ if (p.colles.length) {
 
             html += "</ul></div>";
 
-            layer.bindPopup(html);
+            if (!algunFiltrePatrimonial) {
+    layer.bindPopup(html);
+}
 
         }
 
@@ -6388,6 +6564,19 @@ if (comptador) {
     function(feature, layer) {
 
         var p = feature.properties;
+        var algunFiltrePatrimonial =
+    document.getElementById("f9").checked ||
+    document.getElementById("fge").checked ||
+    document.getElementById("f10").checked ||
+    document.getElementById("f8u").checked ||
+    document.getElementById("finfoantiga").checked ||
+    document.getElementById("fpcaminant").checked ||
+    document.getElementById("fmesinfo").checked ||
+    document.getElementById("fplaques").checked ||
+    document.getElementById("fmonuments").checked ||
+    document.getElementById("fmurals").checked ||
+    document.getElementById("fcarrers").checked ||
+    document.getElementById("fcolles").checked;
 
 
 
@@ -9656,10 +9845,14 @@ if (
         }
 
         html += "</ul></div>";
+        
+        if (algunFiltrePatrimonial) {
+    layer.bindPopup(html);
+} else {
+    crearPopupGeneral(feature, layer);
+}
 
-        layer.bindPopup(html);
-
-    }
+        }
 
                     }).addTo(map);
                     
