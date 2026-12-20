@@ -6757,7 +6757,7 @@
             "any": "1978",
             "figura": "Font urbana amb trencadís i 3 pedres portades de Montserrat",
             "autor": "C. Calbet (Decoració font)",
-            "altres": "La font original decorada amb trencadís va desaparéixer (2012, actualment n’hi ha una sense decoració), el suport on hi ha les pedres tenia una placa metàl·lica que també va desaparéixer (2022).",
+            "altres": "La font original decorada amb trencadís va desaparéixer, actualment n’hi ha una sense decoració. El suport on hi ha les pedres tenia una placa metàl·lica que també va desaparéixer (2022).",
             "colla": "Castellers de Barcelona",
             "castells": "Sí",
             "muixerangues": "",
@@ -9983,7 +9983,7 @@
         "adreca": "Plaça Major de Nou Barris, Nou Barris, Barcelona, Catalunya, Espanya",
         "castells": "Sí",
         "muixerangues": "",
-        "falcons": "",
+        "falcons": "Sí",
         "altres": "",
         "fotos": [
           {
@@ -36021,7 +36021,31 @@
           "Castellers de Vilafranca",
           "Al·lots de Llevant"
         ],
-        "monuments": [],
+        "monuments": [
+          {
+            "nom": "Commemoració 30 aniversari dels Al·lots de Llevant",
+            "any": "2026 (24 d’octubre)",
+            "figura": "",
+            "autor": "",
+            "altres": "",
+            "colla": "Al·lots de Llevant",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "Fotos de la inauguració a IG al compte de Matias Binimelis (@uatu1969).",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": "https://www.instagram.com/p/De5_YMwjY5m/?img_index=1"
+              }
+            ]
+          }
+        ],
         "murals": [],
         "carrers": []
       }
@@ -88910,7 +88934,7 @@
             "maxim_castell": "2d7, 4d8(c) (2012)",
             "web": "http://www.minyonsdelarboc.cat/",
             "padrines": "",
-            "altres": "🏆 Guanyadora del concurs de castells Vila de Torredembarra (edicions 2005, 2007 i 2009, empatatas amb Castellers de Badalona)",
+            "altres": "🏆 Guanyadora del concurs de castells Vila de Torredembarra (edicions 2005, 2007 i 2009, empatats amb Castellers de Badalona)",
             "castells": "Sí",
             "muixerangues": "",
             "falcons": "",
