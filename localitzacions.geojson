@@ -27261,13 +27261,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.6155936,
-          41.5825566
+          1.615628,
+          41.582408
         ]
       },
       "properties": {
         "id": "LC84",
-        "nom": "Les Cotxeres (Plaça Catalunya)",
+        "nom": "Les Cotxeres (local dels Moixiganguers)",
         "poblacio": "Igualada",
         "comarca": "Anoia",
         "territori": "Catalunya",
@@ -27398,72 +27398,7 @@
         "places8u": [],
         "infoantiga": [],
         "pcaminant": [],
-        "mesinfo": [
-          {
-            "id": "DC623",
-            "nom": "Diada de les Cotxeres",
-            "data": "Mitjan març.",
-            "amfitrions": "Moixiganguers d'Igualada",
-            "colla": "Moixiganguers d'Igualada",
-            "principals_castells": "",
-            "info": "",
-            "castells": "Sí",
-            "muixerangues": "",
-            "falcons": "",
-            "fotos": [
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              }
-            ]
-          }
-        ],
+        "mesinfo": [],
         "colles": [
           {
             "nom": "Moixiganguers d'Igualada",
@@ -60990,69 +60925,6 @@
         ],
         "plaques": [
           {
-            "id": "PC156",
-            "colla": "",
-            "castell": "Km 0 del món casteller",
-            "data_castell": "16/11/2011",
-            "data_placa": "",
-            "incidencies": "",
-            "castells": "Sí",
-            "muixerangues": "",
-            "falcons": "",
-            "fotos": [
-              {
-                "url": "fotos/plaques/PC156.jpg",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              },
-              {
-                "url": "",
-                "text": "",
-                "font": "",
-                "font_url": "",
-                "autor": "",
-                "llicencia": "",
-                "llicencia_url": "",
-                "enllac_extern": ""
-              }
-            ]
-          },
-          {
             "id": "PC157",
             "colla": "Colla Joves dels Xiquets de Valls, Colla Vella dels Xiquets de Valls",
             "castell": "Primers 5d8 (descarregat) i 4d9f del s.XX",
@@ -61128,6 +61000,69 @@
             "fotos": [
               {
                 "url": "fotos/plaques/pc158.jpg",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          },
+          {
+            "id": "PC156",
+            "colla": "",
+            "castell": "Km 0 del món casteller",
+            "data_castell": "16/11/2011",
+            "data_placa": "",
+            "incidencies": "",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "fotos/plaques/PC156.jpg",
                 "text": "",
                 "font": "",
                 "font_url": "",
@@ -90239,7 +90174,7 @@
         "murals": [
           {
             "emplaçament": "Casa de la Caritat",
-            "motiu": "Mural 30 anys dels Tirallongues de Manresa (4d8, fet el desembre de 2013, autors Sara Villarta Rodó i Quim Tura Córdoba).",
+            "motiu": "Mural 30 anys dels Tirallongues de Manresa (4d8, fet el desembre de 2023, autors Sara Villarta Rodó i Quim Tura Córdoba).",
             "colla": "Tirallongues de Manresa",
             "localitzacio": "grafiti",
             "material": "paret",
@@ -174344,7 +174279,7 @@
         "places10": [],
         "places8u": [
           {
-            "castell": "3d8f",
+            "castell": "3d8f (Ganàpies (c))",
             "colla": "Arreplegats de la Zona Universitària, Ganàpies de la UAB",
             "diada": "XXXè Aniversari dels Ganàipies",
             "data": "13 de març de 2025",
@@ -174960,6 +174895,161 @@
         "colles": [],
         "colles_relacionades": [
           "Ganàpies de la UAB"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.6160517,
+          41.582612
+        ]
+      },
+      "properties": {
+        "id": "LC819",
+        "nom": "Plaça de Catalunya",
+        "poblacio": "Igualada",
+        "comarca": "Anoia",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "Sí",
+        "muixerangues": "",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [
+          {
+            "id": "DC623",
+            "nom": "Diada de les Cotxeres",
+            "data": "Mitjan març.",
+            "amfitrions": "Moixiganguers d'Igualada",
+            "colla": "Moixiganguers d'Igualada",
+            "principals_castells": "",
+            "info": "",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles": [],
+        "colles_relacionades": [
+          "Moixiganguers d'Igualada"
         ],
         "monuments": [],
         "murals": [],
