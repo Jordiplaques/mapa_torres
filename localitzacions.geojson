@@ -15366,9 +15366,75 @@
         ],
         "pcaminant": [],
         "mesinfo": [],
-        "colles": [],
+        "colles": [
+          {
+            "nom": "Ball de Valencians de Bràfim",
+            "fundacio": "2025",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "",
+            "padrines": "Ball de Valencians de Tarragona i Moixiganga de Valls.",
+            "altres": "Primer ball de valencians documentat a Catalunya (1687), es va recuperar a la festa major de 2025 (23/07). ",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "colles_relacionades": [
           "Colla Vella dels Xiquets de Valls",
+          "Ball de Valencians de Bràfim",
           "Xiquets de Valls (s.XIX)"
         ],
         "monuments": [],
@@ -16237,7 +16303,7 @@
         "pais": "PPCC",
         "adreca": "Plaça de la Vila, Cambrils, Catalunya, Espanya",
         "castells": "Sí",
-        "muixerangues": "",
+        "muixerangues": "Sí",
         "falcons": "",
         "altres": "",
         "fotos": [
@@ -16427,9 +16493,75 @@
             ]
           }
         ],
-        "colles": [],
+        "colles": [
+          {
+            "nom": "Ball de Valencians de Cambrils",
+            "fundacio": "2012",
+            "inactiva": "? No hi ha informació sobre actuacions recents.",
+            "maxim_castell": "",
+            "web": "https://balldevalencians.wixsite.com/cambrils",
+            "padrines": "",
+            "altres": "Es representava per les festes de la Purissima (8/12) entre 1854 i 1904, es recupera per la Purissima de 2012, el 2013 actuen per Sant Pere, a l’aniversari del ball de valencians de Reus i per la Festa Major del Camí (desembre).",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "colles_relacionades": [
           "Colla Jove Xiquets de Tarragona",
+          "Ball de Valencians de Cambrils",
           "Xiquets de Cambrils"
         ],
         "monuments": [],
@@ -20607,7 +20739,7 @@
         "pais": "PPCC",
         "adreca": "Plaça Vella, El Vendrell, Catalunya, Espanya",
         "castells": "Sí",
-        "muixerangues": "",
+        "muixerangues": "Sí",
         "falcons": "",
         "altres": "",
         "fotos": [
@@ -21117,7 +21249,140 @@
             ]
           }
         ],
-        "pcaminant": [],
+        "pcaminant": [
+          {
+            "id": "PC75",
+            "pilar": "",
+            "processo": "",
+            "cercavila": "Sí",
+            "diada": "Ballada d’honor a Santa Anna i cercavila",
+            "data": "Diumenge pel matí cap al 25 de juliol.",
+            "colla": "Ball de Valencians del Vendrell",
+            "participants": "Ball de Valencians del Vendrell",
+            "info": "S’inicia amb una ballada conjunta dels grups de cultura popular i fa un recorregut amb inici i final a la plaça Vella.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          },
+          {
+            "id": "PC76",
+            "pilar": "",
+            "processo": "",
+            "cercavila": "Sí",
+            "diada": "Cercavila dels grups de cultura popular a les Fires de Santa Teresa",
+            "data": "Diumenge pel matí cap al 10 d’octubre.",
+            "colla": "Ball de Valencians del Vendrell",
+            "participants": "Ball de Valencians del Vendrell",
+            "info": "S’inicia amb una ballada conjunta dels grups de cultura popular i fa un recorregut amb inici i final a la plaça Vella.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "mesinfo": [
           {
             "id": "DC472",
@@ -21838,7 +22103,8 @@
           "Castellers del Club d’Esports del Vendrell",
           "Colla Jove del Vendrell",
           "Colla Nova del Vendrell",
-          "Xiquets de Valls (s.XIX)"
+          "Xiquets de Valls (s.XIX)",
+          "Ball de Valencians del Vendrell"
         ],
         "monuments": [],
         "murals": [],
@@ -42432,7 +42698,7 @@
         "pais": "PPCC",
         "adreca": "Plaça del Mercadal, Reus, Catalunya, Espanya",
         "castells": "Sí",
-        "muixerangues": "",
+        "muixerangues": "Sí",
         "falcons": "",
         "altres": "",
         "fotos": [
@@ -42823,7 +43089,7 @@
             "processo": "",
             "cercavila": "",
             "diada": "Vigília de Sant Pere",
-            "data": "28 de juny.",
+            "data": "28 de juny a la nit.",
             "colla": "Xiquets de Reus, Ganxets de Reus",
             "participants": "Xiquets de Reus, Ganxets de Reus",
             "info": "Els Xiquets de Reus (també ho havien fet els Ganxets) alcen un pilar al Prioral de Sant Pere que camina fins al Mercadal (~200 m.) la vigíla de Sant Pere (28/06), ",
@@ -43015,14 +43281,14 @@
           },
           {
             "id": "DC44",
-            "nom": "Ofici de Complertes ",
+            "nom": "Actuació dels seguici festiu i Ofici de Completes ",
             "data": "28 de juny al vespre.",
-            "amfitrions": "Xiquets de Reus",
-            "colla": "Xiquets de Reus",
+            "amfitrions": "Xiquets i Ball de Valencians de Reus",
+            "colla": "Xiquets de Reus, Ball de Valencians de Reus",
             "principals_castells": "",
-            "info": "",
+            "info": "Exhibició dels balls, danses i castells del seguici popular. <br>Durant la festa major una tarda també es fa el <b>cercavila petit</b> on hi participa la canalla de les colles.",
             "castells": "Sí",
-            "muixerangues": "",
+            "muixerangues": "Sí",
             "falcons": "",
             "fotos": [
               {
@@ -43407,6 +43673,7 @@
           "Castellers de Vilafranca",
           "Minyons de Terrassa",
           "Ganxets de Reus",
+          "Ball de Valencians de Reus",
           "Xiquets de Valls (s.XIX)"
         ],
         "monuments": [],
@@ -49979,7 +50246,74 @@
         "places10": [],
         "places8u": [],
         "infoantiga": [],
-        "pcaminant": [],
+        "pcaminant": [
+          {
+            "id": "PC70",
+            "pilar": "",
+            "processo": "",
+            "cercavila": "Sí",
+            "diada": "Sortida dels entremesos i dels balls populars (vigília de Sant Bartomeu)",
+            "data": "23 d’agost al migdia.",
+            "colla": "Moixiganga de Sitges",
+            "participants": "Moixiganga de Sitges",
+            "info": "En finalitzar el cercavila (des de la plaça de l’Ajuntament al Cap de la Vila), es fa una representació completa de la moixiganga.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "mesinfo": [
           {
             "id": "DC72",
@@ -50049,6 +50383,70 @@
             "id": "DC73",
             "nom": "Sant Jordi a Sitges",
             "data": "Finals d’abril.",
+            "amfitrions": "Colla Jove de Castellers de Sitges",
+            "colla": "Colla Jove de Castellers de Sitges",
+            "principals_castells": "",
+            "info": "",
+            "castells": "Sí",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          },
+          {
+            "id": "DC672",
+            "nom": "Vigília de Sant Bartomeu",
+            "data": "23 d’agost per la tarda",
             "amfitrions": "Colla Jove de Castellers de Sitges",
             "colla": "Colla Jove de Castellers de Sitges",
             "principals_castells": "",
@@ -50372,7 +50770,8 @@
           "Castellers de Vilafranca",
           "Colla Jove de Castellers de Sitges",
           "Castellers de Sitges",
-          "Falcons de Sitges"
+          "Falcons de Sitges",
+          "Moixiganga de Sitges"
         ],
         "monuments": [],
         "murals": [
@@ -50647,6 +51046,70 @@
         "infoantiga": [],
         "pcaminant": [],
         "mesinfo": [
+          {
+            "id": "DC673",
+            "nom": "Sortida d’Ofici de Sant Bartomeu",
+            "data": "24 d’agost bal migdia",
+            "amfitrions": "Colla Jove de Castellers de Sitges",
+            "colla": "Colla Jove de Castellers de Sitges",
+            "principals_castells": "",
+            "info": "",
+            "castells": "",
+            "muixerangues": "",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          },
           {
             "id": "DC76",
             "nom": "Diada de Festa Major",
@@ -51177,7 +51640,7 @@
         "pais": "PPCC",
         "adreca": "Plaça de les Cols, Tarragona, Catalunya, Espanya",
         "castells": "Sí",
-        "muixerangues": "",
+        "muixerangues": "Sí",
         "falcons": "",
         "altres": "",
         "fotos": [
@@ -51811,10 +52274,76 @@
             ]
           }
         ],
-        "colles": [],
+        "colles": [
+          {
+            "nom": "Moixiganga de Tarragona",
+            "fundacio": "2000",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/moixigangatgn/",
+            "padrines": "",
+            "altres": "Documentada a Tarragona a mitjans s. XIX (1844), recuperada l’any 2000.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "colles_relacionades": [
           "Xiquets de Tarragona",
           "Colla Jove Xiquets de Tarragona",
+          "Moixiganga de Tarragona",
           "Xiquets del Serrallo",
           "Colla Castellera Sant Pere i Sant Pau",
           "Xiquets de Valls (s.XIX)",
@@ -53173,7 +53702,7 @@
         "pais": "PPCC",
         "adreca": "Plaça de la Font, Tarragona, Catalunya, Espanya",
         "castells": "Sí",
-        "muixerangues": "",
+        "muixerangues": "Sí",
         "falcons": "",
         "altres": "",
         "fotos": [
@@ -53494,7 +54023,74 @@
             ]
           }
         ],
-        "pcaminant": [],
+        "pcaminant": [
+          {
+            "id": "PC77",
+            "pilar": "",
+            "processo": "",
+            "cercavila": "Sí",
+            "diada": "Cercavila de Santa Tecla i tanda de lluïment",
+            "data": "22/09 al vespre i 23/09 pel matí (sortida d’ofici).",
+            "colla": "Ball de Valencians de Tarragona, Moixiganga de Tarragona",
+            "participants": "Ball de valencians i moixiganga de Tarragona",
+            "info": "A la vigília es fa un cercavila amb inici i final a la plaça de la Font i el dia de Santa Tecla després de la sortida d’Ofici es fa la tanda de lluïment del seguici popular a la mateixa plaça. ",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "mesinfo": [
           {
             "id": "DC88",
@@ -54020,7 +54616,9 @@
           "Xiquets de Tarragona",
           "Xiquets del Serrallo",
           "Colla Castellera Sant Pere i Sant Pau",
-          "Xiquets de Valls (s.XIX)"
+          "Xiquets de Valls (s.XIX)",
+          "Ball de Valencians de Tarragona",
+          "Moixiganga de Tarragona"
         ],
         "monuments": [],
         "murals": [],
@@ -65570,7 +66168,7 @@
         "pais": "PPCC",
         "adreca": "Plaça de la Vila, Vilafranca del Penedès, Catalunya, Espanya",
         "castells": "Sí",
-        "muixerangues": "",
+        "muixerangues": "Sí",
         "falcons": "Sí",
         "altres": "",
         "fotos": [
@@ -67159,11 +67757,11 @@
             "cercavila": "Sí",
             "diada": "Seguici de Sant Fèlix",
             "data": "30 d’agost pel matí (a la sortida d’ofici).",
-            "colla": "Castellers de Vilafranca, Xicots de Vilafranca, Falcons de Vilafranca del Penedès",
-            "participants": "Colles locals de castellers i falcons de Vilafranca",
+            "colla": "Castellers de Vilafranca, Xicots de Vilafranca, Falcons de Vilafranca del Penedès, Moixiganga de Vilafranca del Penedès",
+            "participants": "Colles locals de castellers, moixiganga i falcons de Vilafranca",
             "info": "Abans de l’actuació, quan el seguici arriba a la plaça, hi ha una petita mostra dels balls populars, entre ells els Falcons de Vilafranca intenten una estructura, darrerament el pd6ps, que han aconseguit descarregar en diverses ocasions.<br>Durant el matí també es fan pilars a l’entrada d’ofici i en el monument als castellers.",
             "castells": "Sí",
-            "muixerangues": "",
+            "muixerangues": "Sí",
             "falcons": "Sí",
             "fotos": [
               {
@@ -67873,7 +68471,8 @@
           "Colla Joves dels Xiquets de Valls",
           "Minyons de Terrassa",
           "Colla Jove dels Castellers de Vilafranca",
-          "Xiquets de Valls (s.XIX)"
+          "Xiquets de Valls (s.XIX)",
+          "Moixiganga de Vilafranca del Penedès"
         ],
         "monuments": [],
         "murals": [],
@@ -69382,8 +69981,8 @@
         "pais": "PPCC",
         "adreca": "Plaça Jaume I, Vilafranca del Penedès, Catalunya, Espanya",
         "castells": "Sí",
-        "muixerangues": "",
-        "falcons": "",
+        "muixerangues": "Sí",
+        "falcons": "Sí",
         "altres": "",
         "fotos": [
           {
@@ -69574,11 +70173,11 @@
             "cercavila": "",
             "diada": "Processó de Sant Fèlix",
             "data": "30 d’agost vespre/nit.",
-            "colla": "Castellers de Vilafranca, Xicots de Vilafranca, Falcons de Vilafranca del Penedès",
-            "participants": "Colles locals de castellers i falcons de Vilafranca",
-            "info": "Comença amb la sortida del Sant de la Basílica de Santa Maria i recorre la vila acompanyat dels balls populars i les colles castelleres, acaba amb l’espectacular entrada de nou a la basílica on les colles castelleres i falconeres alcen pilars. <br><b>El dia anterior i posterior també hi ha processons</b> que porten la figura del Sant de casa de l’administrador que el custodia fins la basílica (29/08) i de la basílica a l’administrador que el custodiarà fins l’any següent (31/08). ",
+            "colla": "Castellers de Vilafranca, Xicots de Vilafranca, Falcons de Vilafranca del Penedès, Moixiganga de Vilafranca del Penedès",
+            "participants": "Colles locals de castellers, moixiganga i falcons de Vilafranca",
+            "info": "Comença amb la sortida del Sant de la Basílica de Santa Maria i recorre la vila acompanyat dels balls populars i les colles castelleres, acaba amb l’espectacular entrada de nou a la basílica on les colles castelleres i falconeres alcen pilars. <br><b>El dia anterior i posterior també hi ha processons</b> que porten la figura del Sant de casa de l’administrador que el custodia fins la basílica (29/08) i de la basílica a l’administrador que inicia la custodia de la imatge fins l’any següent (31/08). ",
             "castells": "Sí",
-            "muixerangues": "",
+            "muixerangues": "Sí",
             "falcons": "Sí",
             "fotos": [
               {
@@ -69705,7 +70304,8 @@
           "Castellers de Vilafranca",
           "Xicots de Vilafranca",
           "Xiquets de Valls (s.XIX)",
-          "Falcons de Vilafranca del Penedès"
+          "Falcons de Vilafranca del Penedès",
+          "Moixiganga de Vilafranca del Penedès"
         ],
         "monuments": [
           {
@@ -87271,7 +87871,7 @@
         "pais": "",
         "adreca": "",
         "castells": "Sí",
-        "muixerangues": "",
+        "muixerangues": "Sí",
         "falcons": "",
         "altres": "",
         "fotos": [
@@ -87398,10 +87998,75 @@
                 "enllac_extern": ""
               }
             ]
+          },
+          {
+            "nom": "Moixiganga de Sitges",
+            "fundacio": "s. XIX",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/moixiganga.agrupasitges/",
+            "padrines": "",
+            "altres": "S’ha mantingut de forma més o menys continuada des del s.XIX (primeres mencions al 1853) i és l’única moixiganga que va persistir després de la Guerra Civil. Des de 1984 gestionada per l’Agrupació de Balls Populars de Sitges.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
           }
         ],
         "colles_relacionades": [
-          "Colla Jove de Castellers de Sitges"
+          "Colla Jove de Castellers de Sitges",
+          "Moixiganga de Sitges"
         ],
         "monuments": [],
         "murals": [],
@@ -100343,7 +101008,7 @@
       },
       "properties": {
         "id": "LC370",
-        "nom": "Plaça de les Beates",
+        "nom": "Casa dels Entremesos",
         "poblacio": "Barcelona (Ciutat Vella)",
         "comarca": "Barcelonès",
         "territori": "",
@@ -100477,10 +101142,75 @@
                 "enllac_extern": ""
               }
             ]
+          },
+          {
+            "nom": "Moixiganga de Barcelona",
+            "fundacio": "2014",
+            "inactiva": "? No hi ha informació sobre actuacions recents.",
+            "maxim_castell": "",
+            "web": "https://www.facebook.com/moixigangadebarcelona/",
+            "padrines": "Moxiganga de Vilafranca i Moxiganga de Valls.",
+            "altres": "",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
           }
         ],
         "colles_relacionades": [
-          "Falcons de Barcelona"
+          "Falcons de Barcelona",
+          "Moixiganga de Barcelona"
         ],
         "monuments": [],
         "murals": [],
@@ -110226,7 +110956,7 @@
             "maxim_castell": "",
             "web": "https://ballspopularsvilanova.cat/",
             "padrines": "",
-            "altres": "📖 Agrupació de balls populars de la vila, recuperen el Ball de Valencians l’any 2000, pel 2027 es proposen recuperar la moixiganga de Vialnova.",
+            "altres": "📖 Agrupació de balls populars de la vila, recuperen el Ball de Valencians l’any 2000, pel 2027 es proposen recuperar la moixiganga de Vialnova (documentada al 1777 i 1832).",
             "castells": "",
             "muixerangues": "Sí",
             "falcons": "",
@@ -115076,7 +115806,7 @@
         "pais": "",
         "adreca": "",
         "castells": "Sí",
-        "muixerangues": "",
+        "muixerangues": "Sí",
         "falcons": "",
         "altres": "",
         "fotos": [
@@ -115203,13 +115933,212 @@
                 "enllac_extern": ""
               }
             ]
+          },
+          {
+            "id": "PC72",
+            "pilar": "",
+            "processo": "Sí",
+            "cercavila": "",
+            "diada": "Processó de Corpus",
+            "data": "Diumenge de Corpus al vespre.",
+            "colla": "Moixiganga de Sitges",
+            "participants": "Moixiganga de Sitges",
+            "info": "La processó comença i acaba a l’església passa per totes les catifes de flors confeccionades el dia abans.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          },
+          {
+            "id": "PC73",
+            "pilar": "",
+            "processo": "Sí",
+            "cercavila": "",
+            "diada": "Processó cívica (vigília de Sant Bartomeu)",
+            "data": "23 d’agost al vespre.",
+            "colla": "Moixiganga de Sitges",
+            "participants": "Moixiganga de Sitges",
+            "info": "Els balls, músics i autoritats recullen la imatge de Sant Bartomeu i la porten fins a l’esglèsia, els balls la reben en arribar a l’església.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          },
+          {
+            "id": "PC74",
+            "pilar": "",
+            "processo": "Sí",
+            "cercavila": "",
+            "diada": "Processó cívica (vigília de Santa Tecla)",
+            "data": "22 de setembre al vespre.",
+            "colla": "Moixiganga de Sitges",
+            "participants": "Moixiganga de Sitges",
+            "info": "Els balls, músics i autoritats recullen el tabernacle de Santa Tecla i el porten fins a l’esglèsia, els balls reben la imatge de Santa Tecla en arribar a l’església.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
           }
         ],
         "mesinfo": [],
         "colles": [],
         "colles_relacionades": [
           "Colla Jove de Castellers de Sitges",
-          "Castellers de Sitges"
+          "Castellers de Sitges",
+          "Moixiganga de Sitges"
         ],
         "monuments": [],
         "murals": [],
@@ -128021,7 +128950,7 @@
             "maxim_castell": "",
             "web": "",
             "padrines": "",
-            "altres": "📖 Muixeranga tradicional, gestionada per l’Associació Cultural Amics de la Música i el Folklore de Titaigües.",
+            "altres": "📖 Gestionada per l’Associació Cultural Amics de la Música i el Folklore de Titaigües.",
             "castells": "",
             "muixerangues": "Sí",
             "falcons": "",
@@ -130466,7 +131395,74 @@
         "places10": [],
         "places8u": [],
         "infoantiga": [],
-        "pcaminant": [],
+        "pcaminant": [
+          {
+            "id": "PC71",
+            "pilar": "",
+            "processo": "",
+            "cercavila": "Sí",
+            "diada": "Exhibició de balls infantils (festes de Santa Tecla)",
+            "data": "Cap al 23 de setembre (diumenge pel matí).",
+            "colla": "Moixiganga de Sitges, Colla Jove de Castellers de Sitges",
+            "participants": "Moixiganga de Sitges, Colla Jove de Castellers de Sitges",
+            "info": "En finalitzar el cercavila (des de la plaça de l’Ajuntamen) es fa a la Fragata una exhibició dels balls infantils on hi participa la canalla d’aquestes colles.",
+            "castells": "Sí",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "mesinfo": [
           {
             "id": "DC320",
@@ -130535,7 +131531,8 @@
         ],
         "colles": [],
         "colles_relacionades": [
-          "Colla Jove de Castellers de Sitges"
+          "Colla Jove de Castellers de Sitges",
+          "Moixiganga de Sitges"
         ],
         "monuments": [],
         "murals": [],
@@ -136963,7 +137960,7 @@
         "pais": "",
         "adreca": "",
         "castells": "Sí",
-        "muixerangues": "",
+        "muixerangues": "Sí",
         "falcons": "",
         "altres": "",
         "fotos": [
@@ -137024,7 +138021,74 @@
         "places10": [],
         "places8u": [],
         "infoantiga": [],
-        "pcaminant": [],
+        "pcaminant": [
+          {
+            "id": "PC80",
+            "pilar": "",
+            "processo": "Sí",
+            "cercavila": "",
+            "diada": "Processó de les Santes Espines",
+            "data": "Dimecres vespre a mitjan maig",
+            "colla": "Esbart Albada",
+            "participants": "Ball de Valencians de Tàrrega",
+            "info": "La processó comença i acaba a l’església parroquial, després se celebra un Solemne Ofici i a la sortida actuen els diversos elements folklòrics del seguici acabant amb el ball de l’Eixida.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "mesinfo": [
           {
             "id": "DC371",
@@ -137157,7 +138221,8 @@
         ],
         "colles": [],
         "colles_relacionades": [
-          "Margeners de Guissona"
+          "Margeners de Guissona",
+          "Esbart Albada"
         ],
         "monuments": [],
         "murals": [],
@@ -162012,12 +163077,79 @@
         "places10": [],
         "places8u": [],
         "infoantiga": [],
-        "pcaminant": [],
+        "pcaminant": [
+          {
+            "id": "PC79",
+            "pilar": "",
+            "processo": "",
+            "cercavila": "Sí",
+            "diada": "Baixada del Seguici Festiu fins a la Misericòrdia",
+            "data": "25 de setembre pel matí.",
+            "colla": "Ball de Valencians de Reus, Xiquets de Reus",
+            "participants": "Ball de Valencians i Xiquets de Reus",
+            "info": "El cercavila s’inicia a la plaça de la Pastoreta i acaba al Santuari on es fa una ballada dels diversos elements.",
+            "castells": "Sí",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "mesinfo": [
           {
             "id": "DC559",
             "nom": "Actuació al Santuari de la Misericòrdia",
-            "data": "Cap al 25 de setembre",
+            "data": "25 de setembre per la tarda.",
             "amfitrions": "Xiquets de Reus",
             "colla": "Xiquets de Reus",
             "principals_castells": "",
@@ -162081,7 +163213,8 @@
         ],
         "colles": [],
         "colles_relacionades": [
-          "Xiquets de Reus"
+          "Xiquets de Reus",
+          "Ball de Valencians de Reus"
         ],
         "monuments": [],
         "murals": [],
@@ -176713,6 +177846,3080 @@
         ],
         "monuments": [],
         "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.10652,
+          41.152448
+        ]
+      },
+      "properties": {
+        "id": "LC829",
+        "nom": "Reus Circ Social",
+        "poblacio": "Reus",
+        "comarca": "Baix Camp",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Nova Moixiganga de Reus",
+            "fundacio": "2019",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/novamoixiganga/",
+            "padrines": "",
+            "altres": "Impulsada pel Reus Circ Social.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Nova Moixiganga de Reus"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2476216,
+          41.289601
+        ]
+      },
+      "properties": {
+        "id": "LC830",
+        "nom": "Unió Anelles de la Flama",
+        "poblacio": "Valls",
+        "comarca": "Alt Camp",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Moixiganga de Valls",
+            "fundacio": "1991",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/moixigangadevalls/",
+            "padrines": "",
+            "altres": "Hi ha antecedents de la moixiganga al s.XVIII i XIX (1833) i fins la dècada dels 30 del s.XX. Es recupera a les decennals de 1991 per la Unió Anelles de la Flama, actualment forma part del Seguici Cerimonial de la ciutat i des del 2008 actua també per la Candelera.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Moixiganga de Valls"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.051245,
+          41.13904
+        ]
+      },
+      "properties": {
+        "id": "LC831",
+        "nom": "Plaça de l’Església",
+        "poblacio": "Riudoms",
+        "comarca": "Baix Camp",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [
+          {
+            "id": "PC78",
+            "pilar": "",
+            "processo": "",
+            "cercavila": "Sí",
+            "diada": "Seguici festiu de Sant Jaume",
+            "data": "Diumenge proper al 25 de juliol al vespre.",
+            "colla": "Ball de Valencians de Riudoms",
+            "participants": "Ball de Valencians de Riudoms",
+            "info": "Seguici festiu amb inici i final a la plaça de l’Església i que acaba amb l’entrada del Sant i una ballada conjunta, acostuma a posar punt final a la festa major.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Ball de Valencians de Riudoms",
+            "fundacio": "2017",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/tradicionsculturalsderiudoms/",
+            "padrines": "",
+            "altres": "Es representava al s.XIX, actualment impulsada per l’Associació de Tradicions Culturals de Riudoms, forma part del seguici festiu de la Festa Major.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Ball de Valencians de Riudoms"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.10096,
+          41.15143
+        ]
+      },
+      "properties": {
+        "id": "LC832",
+        "nom": "Coordinadora d’Escoles de Dansa Autoritzades",
+        "poblacio": "Reus",
+        "comarca": "Baix Camp",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Ball de Valencians de Reus",
+            "fundacio": "1959",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/ballvalencians/",
+            "padrines": "",
+            "altres": "Documentat el 1683 i durant el s.XVIII i XIX. Es recupera al s.XX l’any 1959 i des de llavors és ballat per diversos esbarts, des de 2003 el balla la Coordinadora d’escoles de Dansa Autoritzades de Reus, forma part del seguici festiu de la festa major i de les festes de la Misericòrdia.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Ball de Valencians de Reus"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2488796,
+          41.1142914
+        ]
+      },
+      "properties": {
+        "id": "LC833",
+        "nom": "Esbart Santa Tecla",
+        "poblacio": "Tarragona",
+        "comarca": "Tarragonès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Ball de Valencians de Tarragona",
+            "fundacio": "1997",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "",
+            "padrines": "",
+            "altres": "Documentat a Tarragona a mitjans s. XIX com a ball de valencians propi, i des de 1633 la presència de balls de valencians a la ciutat. Recuperat per l’Esbart de Santa Tecla. ",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Ball de Valencians de Tarragona"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.6965003,
+          41.3493105
+        ]
+      },
+      "properties": {
+        "id": "LC834",
+        "nom": "L’Escorxador",
+        "poblacio": "Vilafranca del Penedès",
+        "comarca": "Alt Penedès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Moixiganga de Vilafranca del Penedès",
+            "fundacio": "1985",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.moixigangadevilafranca.org/",
+            "padrines": "",
+            "altres": "Primera aparició documentada al 1713 i activa durant el s.XIX. Ara es representa principalment per Festa Major. ",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Moixiganga de Vilafranca del Penedès"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.5340533,
+          41.2238198
+        ]
+      },
+      "properties": {
+        "id": "LC835",
+        "nom": "L’Embarcada",
+        "poblacio": "El Vendrell",
+        "comarca": "Baix Penedès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Ball de Valencians del Vendrell",
+            "fundacio": "2008",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/balldevalencians/",
+            "padrines": "",
+            "altres": "Forma part de l’Agrupació de Cultura Popular l’Embarcada.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Ball de Valencians del Vendrell"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.9247287,
+          41.5406496
+        ]
+      },
+      "properties": {
+        "id": "LC836",
+        "nom": "Esbart Dansaire d’Arbeca",
+        "poblacio": "Arbeca",
+        "comarca": "Les Garrigues",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Ball de Valencians d’Arbeca",
+            "fundacio": "1986",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/esbart_arbeca/",
+            "padrines": "",
+            "altres": "Es va ballar des dels anys 20 del s.XIX fins a 1926, recuperat per l’Esbart Dansaire d’Arbeca, actualment es balla el 15 d’agost,",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Ball de Valencians d’Arbeca"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.141766,
+          41.6475344
+        ]
+      },
+      "properties": {
+        "id": "LC837",
+        "nom": "Ateneu (Plaça del Carme)",
+        "poblacio": "Tàrrega",
+        "comarca": "Urgell",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Esbart Albada",
+            "fundacio": "1952 (com a esbart)",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://ateneutarrega.cat/ca/p/seccions/esbart-albada-1-4",
+            "padrines": "",
+            "altres": "Han recuperat el ball de valencians (al 2023, referències del 1773) i la moixiganga de Sitges a la vila.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Esbart Albada"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.898157,
+          41.539295
+        ]
+      },
+      "properties": {
+        "id": "LC838",
+        "nom": "Esbart Olesà (Plaça dels Països Catalans)",
+        "poblacio": "Olesa de Montserrat",
+        "comarca": "Baix Llobregat",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Moixiganga d’Olesa",
+            "fundacio": "~1985",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/esbartolesa/",
+            "padrines": "",
+            "altres": "Ballada per l’Esbart Olesà, les escenes que representen estan centrades en la Passió d’Olesa.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Moixiganga d’Olesa"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.120766,
+          41.753519
+        ]
+      },
+      "properties": {
+        "id": "LC839",
+        "nom": "Esbart Rosa d’Abril",
+        "poblacio": "Castellterçol",
+        "comarca": "Moianès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Moixganga de Castellterçol",
+            "fundacio": "2005",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.esbartrosadabril.cat/",
+            "padrines": "",
+            "altres": "Representada el Dissabte Sant al vespre per l’Esbart Rosa d’Abril.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Moixganga de Castellterçol"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.246987,
+          41.446917
+        ]
+      },
+      "properties": {
+        "id": "LC840",
+        "nom": "Orfeó Badaloní",
+        "poblacio": "Badalona",
+        "comarca": "Barcelonès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Moixiganga de Badalona",
+            "fundacio": "1991",
+            "inactiva": "",
+            "maxim_castell": "",
+            "web": "https://www.instagram.com/moixigangabadalona20/",
+            "padrines": "",
+            "altres": "Integrada dins l’Orfeó Badaloní des de 2016, es representa el diumenge de Rams a l’Esglèsia de Santa Maria.",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Moixiganga de Badalona"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.103578,
+          41.157013
+        ]
+      },
+      "properties": {
+        "id": "LC841",
+        "nom": "Esplai Fem-nos Amics",
+        "poblacio": "Reus",
+        "comarca": "Baix Camp",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [
+          {
+            "nom": "Moixiganga de Reus",
+            "fundacio": "2007",
+            "inactiva": "2008",
+            "maxim_castell": "",
+            "web": "",
+            "padrines": "",
+            "altres": "Recuperació per part de l’esplai Fem-nos Amics de la Moixiganga de Reus (documentada des de 1775).",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles_relacionades": [
+          "Moixiganga de Reus"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.246265,
+          41.452692
+        ]
+      },
+      "properties": {
+        "id": "LC842",
+        "nom": "Parròquia de Santa Maria",
+        "poblacio": "Badalona",
+        "comarca": "Barcelonès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [
+          {
+            "id": "DC668",
+            "nom": "Representació de la Moixiganga de Badalona",
+            "data": "Diumenge de Rams a la nit.",
+            "amfitrions": "Moixiganga de Badalona",
+            "colla": "Moixiganga de Badalona",
+            "principals_castells": "",
+            "info": "",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles": [],
+        "colles_relacionades": [
+          "Moixiganga de Badalona"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1205884,
+          41.7515067
+        ]
+      },
+      "properties": {
+        "id": "LC843",
+        "nom": "Plaça Vella ",
+        "poblacio": "Castellterçol",
+        "comarca": "Moianès",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [
+          {
+            "id": "DC669",
+            "nom": "Representació de la Moixiganga de Castellterçol",
+            "data": "Dissabte Sant al vespre.",
+            "amfitrions": "Moixganga de Castellterçol",
+            "colla": "Moixganga de Castellterçol",
+            "principals_castells": "",
+            "info": "",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles": [],
+        "colles_relacionades": [
+          "Moixganga de Castellterçol"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.893502,
+          41.545598
+        ]
+      },
+      "properties": {
+        "id": "LC844",
+        "nom": "Parròquia de Santa Maria",
+        "poblacio": "Olesa de Montserrat",
+        "comarca": "Baix Llobregat",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [
+          {
+            "id": "DC670",
+            "nom": "Missa dels Misteris",
+            "data": "Dimarts de Setmana Santa al vespres.",
+            "amfitrions": "Moixiganga d’Olesa",
+            "colla": "Moixiganga d’Olesa",
+            "principals_castells": "La moixganga representa el seu ball en aquest Ofici.",
+            "info": "",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles": [],
+        "colles_relacionades": [
+          "Moixiganga d’Olesa"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.9242512,
+          41.5416803
+        ]
+      },
+      "properties": {
+        "id": "LC845",
+        "nom": "Plaça Major",
+        "poblacio": "Arbeca",
+        "comarca": "Les Garrigues",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [
+          {
+            "id": "PC244",
+            "colla": "Ball de Valencians d’Arbeca",
+            "castell": "",
+            "data_castell": "",
+            "data_placa": "",
+            "incidencies": "",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "Fotos a l’instagram de l’autora del dibuix (@dolors.idea)",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": "https://www.instagram.com/p/Clj4jJ6tzwj/?img_index=1"
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [
+          {
+            "id": "DC673",
+            "nom": "Ball de festa major",
+            "data": "15 d’agost al migdia (a la sortida d’ofici)",
+            "amfitrions": "",
+            "colla": "",
+            "principals_castells": "A la sortida d’ofici es representa el ball de valencians d’Arbeca, es realitza entre la plaça de l’Església i la plaça Major.",
+            "info": "",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles": [],
+        "colles_relacionades": [
+          "Ball de Valencians d’Arbeca"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.247228,
+          41.284086
+        ]
+      },
+      "properties": {
+        "id": "LC846",
+        "nom": "Església de Sant Joan",
+        "poblacio": "Valls",
+        "comarca": "Alt Camp",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [
+          {
+            "id": "DC674",
+            "nom": "Representació completa del ball de la Moixiganga de Valls",
+            "data": "2 de febrer pel matí",
+            "amfitrions": "Moixiganga de Valls",
+            "colla": "Moixiganga de Valls",
+            "principals_castells": "Abans d’Ofici el dia de la Candela es fa una representació d’aquest ball a l’interior del temple.",
+            "info": "",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
+        "colles": [],
+        "colles_relacionades": [
+          "Moixiganga de Valls"
+        ],
+        "monuments": [],
+        "murals": [],
+        "carrers": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.92557,
+          41.541461
+        ]
+      },
+      "properties": {
+        "id": "LC847",
+        "nom": "Passatge de la Samfaina",
+        "poblacio": "Arbeca",
+        "comarca": "Les Garrigues",
+        "territori": "",
+        "pais": "",
+        "adreca": "",
+        "castells": "",
+        "muixerangues": "Sí",
+        "falcons": "",
+        "altres": "",
+        "fotos": [
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          },
+          {
+            "url": "",
+            "text": "",
+            "font": "",
+            "font_url": "",
+            "autor": "",
+            "llicencia": "",
+            "llicencia_url": "",
+            "enllac_extern": ""
+          }
+        ],
+        "plaques": [],
+        "places9": [],
+        "placesge": [],
+        "places10": [],
+        "places8u": [],
+        "infoantiga": [],
+        "pcaminant": [],
+        "mesinfo": [],
+        "colles": [],
+        "colles_relacionades": [
+          "Ball de Valencians d’Arbeca"
+        ],
+        "monuments": [],
+        "murals": [
+          {
+            "emplaçament": "Arbeca",
+            "motiu": "Mural del Ball de Valencians d’Arbeca, autora Dolors Tilló, inaugurat el 12/08/2022.",
+            "colla": "Ball de Valencians d’Arbeca",
+            "localitzacio": "Mural",
+            "material": "Paret",
+            "castells": "",
+            "muixerangues": "Sí",
+            "falcons": "",
+            "fotos": [
+              {
+                "url": "",
+                "text": "Fotos a l’instagram de l’autora (@dolors.idea)",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": "https://www.instagram.com/p/ChKgB-FthiI/?img_index=1"
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              },
+              {
+                "url": "",
+                "text": "",
+                "font": "",
+                "font_url": "",
+                "autor": "",
+                "llicencia": "",
+                "llicencia_url": "",
+                "enllac_extern": ""
+              }
+            ]
+          }
+        ],
         "carrers": []
       }
     }
